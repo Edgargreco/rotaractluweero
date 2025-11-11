@@ -1,0 +1,4692 @@
+
+&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot; class=&quot;&quot;&gt;
+
+
+&lt;head&gt;
+    &lt;meta charset=&quot;UTF-8&quot;&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+    &lt;meta name=&quot;description&quot; content=&quot;Rotaract District 9212 - People of Action creating positive change in our communities&quot;&gt;
+    &lt;title&gt;Rotaract District 9212 | People of Action&lt;/title&gt;
+
+    &lt;!-- Main --&gt;
+    &lt;link rel=&quot;stylesheet&quot; href=&quot;assets/0000000002/css/base.css&quot;&gt;
+    &lt;link rel=&quot;stylesheet&quot; href=&quot;assets/0000000002/css/shared.css&quot;&gt;
+    &lt;link rel=&quot;stylesheet&quot; href=&quot;assets/0000000002/css/jquery.fancybox.min.css&quot;&gt;
+
+    &lt;!-- Favicon --&gt;
+    &lt;link rel=&quot;icon&quot; type=&quot;image/png&quot; href=&quot;assets/images/misc/rct.png&quot;&gt;
+
+    &lt;!-- Font Awesome --&gt;
+    &lt;link rel=&quot;stylesheet&quot; href=&quot;assets/fontawesome/css/all.css&quot;&gt;
+
+    &lt;!-- Google Fonts --&gt;
+    &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;
+    &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;
+    &lt;link href=&quot;https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+
+    &lt;!-- &lt;meta property=&quot;og:title&quot; content=&quot;&quot; /&gt;
+    &lt;meta property=&quot;og:description&quot; content=&quot;&quot; /&gt;
+    &lt;meta property=&quot;og:image&quot; content=&quot;&quot; /&gt;
+    &lt;meta property=&quot;og:url&quot; content=&quot;&quot; /&gt;
+    &lt;meta property=&quot;og:type&quot; content=&quot;website&quot; /&gt;
+
+    &lt;meta name=&quot;twitter:card&quot; content=&quot;summary_large_image&quot; /&gt;
+    &lt;meta name=&quot;twitter:title&quot; content=&quot;&quot; /&gt;
+    &lt;meta name=&quot;twitter:description&quot; content=&quot;&quot; /&gt;
+    &lt;meta name=&quot;twitter:image&quot; content=&quot;&quot; /&gt;
+    &lt;meta name=&quot;twitter:url&quot; content=&quot;&quot; /&gt; --&gt;
+
+    &lt;script src=&quot;assets/0000000002/js/notify.js&quot;&gt;&lt;/script&gt;
+    &lt;script src=&quot;assets/0000000002/js/jquery-3.7.1.min.js&quot;&gt;&lt;/script&gt;
+    &lt;script src=&quot;assets/0000000002/js/jquery.fancybox.min.js&quot;&gt;&lt;/script&gt;
+
+    
+    
+    &lt;script src=&quot;https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js&quot;&gt;&lt;/script&gt;
+    &lt;script src=&quot;https://www.google.com/recaptcha/api.js&quot; async defer&gt;&lt;/script&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+    &lt;div class=&quot;notification-container&quot; id=&quot;notificationContainer&quot;&gt;&lt;/div&gt;
+
+    &lt;style&gt;
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--white);
+    box-shadow: var(--shadow-sm);
+    z-index: 10000;
+    transition: all var(--transition-medium);
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space-sm) 0;
+}
+
+.logo img {
+    height: 50px;
+    width: auto;
+    transition: all var(--transition-medium);
+}
+
+.mobile-menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    width: 40px;
+    height: 40px;
+    position: relative;
+    cursor: pointer;
+    z-index: 1001;
+    padding: 0;
+}
+
+.mobile-menu-toggle .bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: var(--primary);
+    margin: 5px auto;
+    transition: all var(--transition-medium);
+}
+
+.mobile-menu-toggle.active .bar:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.mobile-menu-toggle.active .bar:nth-child(2) {
+    opacity: 0;
+}
+
+.mobile-menu-toggle.active .bar:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    margin-right: var(--space-md);
+}
+
+.nav-list li {
+    position: relative;
+    margin-left: var(--space-md);
+}
+
+.nav-list a {
+    color: var(--dark-gray);
+    font-weight: 500;
+    padding: var(--space-xs) 0;
+    position: relative;
+    text-decoration: none;
+}
+
+.nav-list a:after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--primary);
+    transition: width var(--transition-medium);
+}
+
+.nav-list a:hover:after,
+.nav-list a.active:after {
+    width: 100%;
+}
+
+.nav-list a.active {
+    color: var(--primary);
+}
+
+@media (max-width: 1000px) {
+    .mobile-menu-toggle {
+        display: block;
+    }
+
+    .main-nav {
+        position: fixed;
+        display: none;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background-color: var(--white);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        transform: translateX(100%);
+        transition: transform var(--transition-medium);
+        z-index: 1000;
+        padding: var(--space-xl);
+    }
+
+    .main-nav.active {
+        display: flex;
+        transform: translateX(0);
+    }
+
+    .nav-list {
+        flex-direction: column;
+        margin-right: 0;
+        margin-bottom: var(--space-lg);
+        text-align: center;
+    }
+
+    .nav-list li {
+        margin: var(--space-sm) 0;
+    }
+
+    .nav-list a {
+        font-size: var(--h5);
+    }
+}
+
+.more-dropdown {
+    position: relative;
+}
+
+.more-dropdown .dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 215%;
+    left: 0;
+    min-width: 180px;
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+    padding: 0.5rem 0;
+    z-index: 999;
+    border-radius: 4px;
+    list-style: none;
+}
+
+.more-dropdown.show-dropdown .dropdown-menu {
+    display: block;
+}
+
+.more-dropdown .dropdown-menu li {
+    margin: 0;
+    padding: 0;
+}
+
+.more-dropdown .dropdown-menu a {
+    display: block;
+    padding: 0.5rem 1rem;
+    white-space: nowrap;
+    color: var(--dark-gray);
+}
+
+.more-dropdown .dropdown-menu a:hover,
+.more-dropdown .dropdown-menu a.active {
+    background-color: var(--primary-light);
+    color: var(--primary);
+}
+
+.mobile-only {
+    display: none;
+}
+
+@media (max-width: 1000px) {
+    .more-dropdown {
+        display: none;
+    }
+
+    .mobile-only {
+        display: block;
+    }
+}
+
+.nav-list a.half-active {
+    color: var(--primary);
+    opacity: 0.8;
+}
+
+.mini-top-banner {
+    margin-top: 80px;
+    height: 400px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.mini-top-banner img.banner-bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    opacity: 15%;
+    transition: transform 0.05s ease-out;
+}
+
+.mini-top-banner .mtb-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0, 74, 135, 0.4), rgba(0, 74, 135, 0.6));
+    z-index: 2;
+    pointer-events: none;
+    box-shadow: var(--shadow-lg);
+}
+
+.mtb-hero-content {
+    max-width: 800px;
+    padding: 2rem;
+    position: relative;
+    z-index: 3;
+    transform: translateY(20px);
+    opacity: 0;
+    animation: fadeInUp 1s var(--transition-slow) forwards;
+}
+
+@keyframes fadeInUp {
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.mtb-hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    line-height: 1.2;
+    color: var(--primary-dark);
+}
+
+.mtb-hero-content p {
+    font-size: 1.25rem;
+    margin-bottom: 0;
+    opacity: 0.9;
+}
+
+.mtb-scroll-down {
+    cursor: pointer;
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    color: white;
+    font-size: 1.5rem;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+
+    0%,
+    20%,
+    50%,
+    80%,
+    100% {
+        transform: translateY(0) translateX(-50%);
+    }
+
+    40% {
+        transform: translateY(-20px) translateX(-50%);
+    }
+
+    60% {
+        transform: translateY(-10px) translateX(-50%);
+    }
+}
+
+@media (max-width: 992px) {
+    .mtb-hero-content h1 {
+        font-size: 2.75rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .mtb-hero-content h1 {
+        font-size: 2.25rem;
+    }
+
+    .mtb-hero-content p {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .mtb-contact-hero {
+        height: 400px;
+    }
+
+    .mtb-hero-content h1 {
+        font-size: 2rem;
+    }
+}
+&lt;/style&gt;
+
+&lt;header class=&quot;header&quot;&gt;
+    &lt;div class=&quot;container-nav&quot;&gt;
+        &lt;div class=&quot;header-inner&quot;&gt;
+            &lt;div class=&quot;logo&quot;&gt;
+                &lt;a href=&quot;index&quot; aria-label=&quot;Rotaract District 9212&quot;&gt;
+                    &lt;img src=&quot;assets/images/misc/Rotaract Logo_EN21-03.png&quot; alt=&quot;Rotaract District 9212 Logo&quot; width=&quot;180&quot;&gt;
+                &lt;/a&gt;
+            &lt;/div&gt;
+
+            &lt;button class=&quot;mobile-menu-toggle&quot; aria-label=&quot;Toggle navigation menu&quot; aria-expanded=&quot;false&quot;&gt;
+                &lt;span class=&quot;bar&quot;&gt;&lt;/span&gt;
+                &lt;span class=&quot;bar&quot;&gt;&lt;/span&gt;
+                &lt;span class=&quot;bar&quot;&gt;&lt;/span&gt;
+            &lt;/button&gt;
+
+            &lt;nav class=&quot;main-nav&quot; aria-label=&quot;Main navigation&quot;&gt;
+                
+                &lt;ul class=&quot;nav-list&quot;&gt;
+                    &lt;li&gt;&lt;a href=&quot;index&quot; class=&quot;active&quot;&gt;Home&lt;/a&gt;&lt;/li&gt;
+                    &lt;li&gt;&lt;a href=&quot;about-us&quot; class=&quot;&quot;&gt;About Us&lt;/a&gt;&lt;/li&gt;
+                    &lt;li&gt;&lt;a href=&quot;projects&quot; class=&quot;&quot;&gt;Projects&lt;/a&gt;&lt;/li&gt;
+                    &lt;li&gt;&lt;a href=&quot;events&quot; class=&quot;&quot;&gt;Events&lt;/a&gt;&lt;/li&gt;
+                    &lt;li&gt;&lt;a href=&quot;blogs&quot; class=&quot;&quot;&gt;Blogs&lt;/a&gt;&lt;/li&gt;
+
+                    &lt;li class=&quot;more-dropdown&quot;&gt;
+                        &lt;a href=&quot;#&quot; class=&quot;&quot; onclick=&quot;return false;&quot;&gt;
+                            More &lt;span style=&quot;font-size: 0.75rem;&quot;&gt;▼&lt;/span&gt;
+                        &lt;/a&gt;
+                        &lt;ul class=&quot;dropdown-menu&quot;&gt;
+                            &lt;li&gt;&lt;a href=&quot;programs&quot; class=&quot;&quot;&gt;Programs&lt;/a&gt;&lt;/li&gt;
+                            &lt;li&gt;&lt;a href=&quot;calendar&quot; class=&quot;&quot;&gt;Calendar&lt;/a&gt;&lt;/li&gt;
+                            &lt;li&gt;&lt;a href=&quot;resources&quot; class=&quot;&quot;&gt;Resources&lt;/a&gt;&lt;/li&gt;
+                            &lt;li&gt;&lt;a href=&quot;gallery&quot; class=&quot;&quot;&gt;Gallery&lt;/a&gt;&lt;/li&gt;
+                            &lt;li&gt;&lt;a href=&quot;get-involved&quot; class=&quot;&quot;&gt;Get Involved&lt;/a&gt;&lt;/li&gt;
+                        &lt;/ul&gt;
+                    &lt;/li&gt;
+
+                    &lt;li class=&quot;mobile-only&quot;&gt;&lt;a href=&quot;programs&quot; class=&quot;&quot;&gt;Programs&lt;/a&gt;&lt;/li&gt;
+                    &lt;li class=&quot;mobile-only&quot;&gt;&lt;a href=&quot;resources&quot; class=&quot;&quot;&gt;Resources&lt;/a&gt;&lt;/li&gt;
+                    &lt;li class=&quot;mobile-only&quot;&gt;&lt;a href=&quot;gallery&quot; class=&quot;&quot;&gt;Gallery&lt;/a&gt;&lt;/li&gt;
+                    &lt;li class=&quot;mobile-only&quot;&gt;&lt;a href=&quot;get-involved&quot; class=&quot;&quot;&gt;Get Involved&lt;/a&gt;&lt;/li&gt;
+
+                    &lt;li&gt;&lt;a href=&quot;contact-us&quot; class=&quot;&quot;&gt;Contact Us&lt;/a&gt;&lt;/li&gt;
+                &lt;/ul&gt;
+
+                &lt;div class=&quot;nav-cta&quot;&gt;
+                    &lt;a href=&quot;donate&quot; class=&quot;button button-secondary true-white&quot;&gt;Donate Now&lt;/a&gt;
+                &lt;/div&gt;
+            &lt;/nav&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/header&gt;
+
+&lt;script&gt;
+document.addEventListener('DOMContentLoaded', () =&gt; {
+    const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
+    const mainNav = document.querySelector('.main-nav');
+
+    mobileMenuToggle.addEventListener('click', function() {
+        const isExpanded = this.getAttribute('aria-expanded') === 'true';
+        this.setAttribute('aria-expanded', !isExpanded);
+        mainNav.classList.toggle('active');
+        this.classList.toggle('active');
+    });
+
+    const moreDropdown = document.querySelector('.more-dropdown');
+    const dropdownMenu = moreDropdown?.querySelector('.dropdown-menu');
+    let hideTimer;
+
+    if (moreDropdown &amp;&amp; dropdownMenu) {
+        moreDropdown.addEventListener('mouseenter', () =&gt; {
+            clearTimeout(hideTimer);
+            moreDropdown.classList.add('show-dropdown');
+        });
+        moreDropdown.addEventListener('mouseleave', () =&gt; {
+            hideTimer = setTimeout(() =&gt; {
+                moreDropdown.classList.remove('show-dropdown');
+            }, 200);
+        });
+        dropdownMenu.addEventListener('mouseenter', () =&gt; {
+            clearTimeout(hideTimer);
+        });
+        dropdownMenu.addEventListener('mouseleave', () =&gt; {
+            hideTimer = setTimeout(() =&gt; {
+                moreDropdown.classList.remove('show-dropdown');
+            }, 200);
+        });
+    }
+
+    const scrollDown = document.querySelector('.mtb-scroll-down');
+    if (scrollDown) {
+        scrollDown.addEventListener('click', function() {
+            const smoothScrollToStartSection = document.querySelector('.smooth-scroll-to-start-section');
+            if (smoothScrollToStartSection) {
+                window.scrollTo({
+                    top: smoothScrollToStartSection.offsetTop - 80,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    }
+
+    const bgImage = document.querySelector('.mini-top-banner img.banner-bg');
+
+    function updateParallax() {
+        const scrollY = window.scrollY;
+        if (bgImage) {
+            const offset = scrollY * 0.5;
+            bgImage.style.transform = `translateY(${offset}px)`;
+        }
+    }
+
+    window.addEventListener('scroll', updateParallax);
+
+});
+&lt;/script&gt;
+    &lt;!-- Slider Section --&gt;
+        &lt;section class=&quot;hero-slider&quot; aria-label=&quot;Rotaract District 9212 Highlights&quot;&gt;
+        &lt;div class=&quot;slider-container&quot;&gt;
+                        &lt;div class=&quot;slide active&quot; style=&quot;background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('assets/images/misc/rct-1.png');&quot;&gt;
+                &lt;div class=&quot;slide-content&quot;&gt;
+                    &lt;h2&gt;Rotaract District 9212&lt;/h2&gt;
+                    &lt;p class=&quot;text-xl&quot;&gt;People of Action Creating Positive Change&lt;/p&gt;
+                                        &lt;div class=&quot;hero-cta&quot;&gt;
+                                                &lt;a href=&quot;about-us&quot; class=&quot;button&quot;&gt;Learn More&lt;/a&gt;
+                                                &lt;a href=&quot;contact-us&quot; class=&quot;button button-outline-w&quot;&gt;Contact Us&lt;/a&gt;
+                                            &lt;/div&gt;
+                                    &lt;/div&gt;
+                &lt;button class=&quot;info-toggle&quot; aria-label=&quot;More information about this slide&quot;&gt;
+                    &lt;i class=&quot;fas fa-info-circle&quot;&gt;&lt;/i&gt;
+                &lt;/button&gt;
+                &lt;div class=&quot;slide-info&quot;&gt;
+                    &lt;p&gt;Rotaract District 9212 unites young leaders across Eastern Africa, driving impactful service while nurturing leadership, fellowship, and personal growth.&lt;/p&gt;
+                    &lt;div class=&quot;close-info&quot; aria-label=&quot;Close information&quot;&gt;
+                        &lt;i class=&quot;fas fa-times&quot;&gt;&lt;/i&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+                        &lt;div class=&quot;slide&quot; style=&quot;background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('assets/images/misc/rct-2.png');&quot;&gt;
+                &lt;div class=&quot;slide-content&quot;&gt;
+                    &lt;h2&gt;Serving Our Communities&lt;/h2&gt;
+                    &lt;p class=&quot;text-xl&quot;&gt;Making a difference where it matters most&lt;/p&gt;
+                                    &lt;/div&gt;
+                &lt;button class=&quot;info-toggle&quot; aria-label=&quot;More information about this slide&quot;&gt;
+                    &lt;i class=&quot;fas fa-info-circle&quot;&gt;&lt;/i&gt;
+                &lt;/button&gt;
+                &lt;div class=&quot;slide-info&quot;&gt;
+                    &lt;p&gt;Our clubs dedicate thousands of volunteer hours every year, addressing local challenges with hands-on service and compassion.&lt;/p&gt;
+                    &lt;div class=&quot;close-info&quot; aria-label=&quot;Close information&quot;&gt;
+                        &lt;i class=&quot;fas fa-times&quot;&gt;&lt;/i&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+                        &lt;div class=&quot;slide&quot; style=&quot;background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('assets/images/misc/rct-3.png');&quot;&gt;
+                &lt;div class=&quot;slide-content&quot;&gt;
+                    &lt;h2&gt;Developing Leaders&lt;/h2&gt;
+                    &lt;p class=&quot;text-xl&quot;&gt;Building skills for tomorrow's challenges&lt;/p&gt;
+                                    &lt;/div&gt;
+                &lt;button class=&quot;info-toggle&quot; aria-label=&quot;More information about this slide&quot;&gt;
+                    &lt;i class=&quot;fas fa-info-circle&quot;&gt;&lt;/i&gt;
+                &lt;/button&gt;
+                &lt;div class=&quot;slide-info&quot;&gt;
+                    &lt;p&gt;Through mentorship and training, Rotaract empowers members to take initiative and lead transformative projects in their communities.&lt;/p&gt;
+                    &lt;div class=&quot;close-info&quot; aria-label=&quot;Close information&quot;&gt;
+                        &lt;i class=&quot;fas fa-times&quot;&gt;&lt;/i&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+                        &lt;div class=&quot;slide&quot; style=&quot;background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('assets/images/misc/rct-4.png');&quot;&gt;
+                &lt;div class=&quot;slide-content&quot;&gt;
+                    &lt;h2&gt;Global Network&lt;/h2&gt;
+                    &lt;p class=&quot;text-xl&quot;&gt;Connecting with Rotaractors worldwide&lt;/p&gt;
+                                    &lt;/div&gt;
+                &lt;button class=&quot;info-toggle&quot; aria-label=&quot;More information about this slide&quot;&gt;
+                    &lt;i class=&quot;fas fa-info-circle&quot;&gt;&lt;/i&gt;
+                &lt;/button&gt;
+                &lt;div class=&quot;slide-info&quot;&gt;
+                    &lt;p&gt;With over 250,000 members in 184 countries, Rotaract connects youth globally to share ideas, collaborate, and drive international change.&lt;/p&gt;
+                    &lt;div class=&quot;close-info&quot; aria-label=&quot;Close information&quot;&gt;
+                        &lt;i class=&quot;fas fa-times&quot;&gt;&lt;/i&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+            
+            &lt;div class=&quot;slider-control prev&quot; aria-label=&quot;Previous slide&quot;&gt;&lt;i class=&quot;fas fa-chevron-left&quot;&gt;&lt;/i&gt;&lt;/div&gt;
+            &lt;div class=&quot;slider-control next&quot; aria-label=&quot;Next slide&quot;&gt;&lt;i class=&quot;fas fa-chevron-right&quot;&gt;&lt;/i&gt;&lt;/div&gt;
+
+            &lt;div class=&quot;slider-indicators&quot;&gt;
+                                &lt;button class=&quot;indicator active&quot; aria-label=&quot;Go to slide 1&quot;&gt;&lt;/button&gt;
+                                &lt;button class=&quot;indicator&quot; aria-label=&quot;Go to slide 2&quot;&gt;&lt;/button&gt;
+                                &lt;button class=&quot;indicator&quot; aria-label=&quot;Go to slide 3&quot;&gt;&lt;/button&gt;
+                                &lt;button class=&quot;indicator&quot; aria-label=&quot;Go to slide 4&quot;&gt;&lt;/button&gt;
+                            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/section&gt;
+    
+    &lt;main id=&quot;main-content&quot;&gt;
+                &lt;section class=&quot;section about-section&quot;&gt;
+            &lt;div class=&quot;container&quot;&gt;
+                &lt;div class=&quot;about-grid&quot;&gt;
+                    &lt;div class=&quot;about-content&quot;&gt;
+                        &lt;h2 class=&quot;section-title&quot;&gt;Welcome to Rotaract District 9212&lt;/h2&gt;
+                        &lt;p class=&quot;text-center text-lg&quot;&gt;Rotaract brings together people ages 18 and older to exchange ideas with leaders in the community, develop leadership and professional skills, and have fun through service.&lt;/p&gt;
+                                                &lt;div class=&quot;about-cta&quot;&gt;
+                            &lt;a href=&quot;about-us&quot; class=&quot;button&quot;&gt;
+                                Learn More About Us                            &lt;/a&gt;
+                        &lt;/div&gt;
+                                            &lt;/div&gt;
+                    &lt;div class=&quot;about-image&quot;&gt;
+                        &lt;img src=&quot;assets/images/misc/about.jpg&quot; alt=&quot;Rotaract members working together on a community project&quot; loading=&quot;lazy&quot;&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/section&gt;
+        
+                &lt;section class=&quot;section stats-section&quot; style=&quot;background: var(--gradient-primary); color: var(--white);&quot;&gt;
+            &lt;div class=&quot;container&quot;&gt;
+                &lt;h2 class=&quot;section-title&quot; style=&quot;color: var(--white);&quot;&gt;Our Impact in Numbers&lt;/h2&gt;
+                &lt;p class=&quot;text-center text-lg&quot; style=&quot;margin-bottom: var(--space-lg);&quot;&gt;
+                    We measure our success by the positive change we create in our communities                &lt;/p&gt;
+
+                &lt;div class=&quot;stats-grid&quot;&gt;
+                                        &lt;div class=&quot;stat-item&quot;&gt;
+                        &lt;div class=&quot;stat-number&quot; data-count=&quot;150&quot;&gt;0&lt;/div&gt;
+                        &lt;div class=&quot;stat-label&quot;&gt;Clubs&lt;/div&gt;
+                    &lt;/div&gt;
+                                        &lt;div class=&quot;stat-item&quot;&gt;
+                        &lt;div class=&quot;stat-number&quot; data-count=&quot;2000&quot;&gt;0&lt;/div&gt;
+                        &lt;div class=&quot;stat-label&quot;&gt;Members&lt;/div&gt;
+                    &lt;/div&gt;
+                                        &lt;div class=&quot;stat-item&quot;&gt;
+                        &lt;div class=&quot;stat-number&quot; data-count=&quot;1000&quot;&gt;0&lt;/div&gt;
+                        &lt;div class=&quot;stat-label&quot;&gt;Projects&lt;/div&gt;
+                    &lt;/div&gt;
+                                        &lt;div class=&quot;stat-item&quot;&gt;
+                        &lt;div class=&quot;stat-number&quot; data-count=&quot;11000&quot;&gt;0&lt;/div&gt;
+                        &lt;div class=&quot;stat-label&quot;&gt;Volunteer Hours&lt;/div&gt;
+                    &lt;/div&gt;
+                                    &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/section&gt;
+        
+        
+                
+        &lt;section class=&quot;drr-highlight&quot; aria-labelledby=&quot;drr-title&quot;&gt;
+            &lt;div class=&quot;container&quot;&gt;
+                &lt;div class=&quot;drr-slider-container&quot;&gt;
+                    &lt;div class=&quot;drr-header&quot;&gt;
+                        &lt;h2 id=&quot;drr-title&quot;&gt;Monthly Message from the DRR&lt;/h2&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;drr-content-wrapper&quot;&gt;
+                        &lt;div class=&quot;drr-portrait&quot;&gt;
+                            &lt;div class=&quot;portrait-master&quot; data-drr-code=&quot;2025-2026&quot;&gt;
+                                &lt;div class=&quot;portrait-frame&quot;&gt;
+                                                                        &lt;img src=&quot;assets/images/profiles/peter-mwarangu-1.jpg&quot; alt=&quot;Peter Mwarangu Portrait&quot; class=&quot;portrait-image&quot; onerror=&quot;this.onerror=null;this.src='assets/images/profiles/outline.png';&quot;&gt;
+                                    &lt;div class=&quot;portrait-overlay&quot;&gt;&lt;/div&gt;
+                                &lt;/div&gt;
+                                &lt;div class=&quot;drr-footer&quot;&gt;
+                                    &lt;a href=&quot;drr?year=2025-2026&quot; class=&quot;drr-cta&quot;&gt;
+                                        &lt;span class=&quot;drr-role-label&quot;&gt;Meet the DRR&lt;/span&gt;
+                                        &lt;svg width=&quot;18&quot; height=&quot;18&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;
+                                            &lt;path d=&quot;M5 12h14M12 5l7 7-7 7&quot; /&gt;
+                                        &lt;/svg&gt;
+                                    &lt;/a&gt;
+                                &lt;/div&gt;
+                            &lt;/div&gt;
+                        &lt;/div&gt;
+
+                        &lt;div class=&quot;drr-message-container&quot;&gt;
+                            &lt;div class=&quot;month-nav&quot;&gt;
+                                &lt;button class=&quot;month-arrow prev&quot; aria-label=&quot;Previous message&quot; disabled&gt;
+                                    &lt;svg width=&quot;24&quot; height=&quot;24&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;
+                                        &lt;path d=&quot;M15 18l-6-6 6-6&quot; /&gt;
+                                    &lt;/svg&gt;
+                                &lt;/button&gt;
+                                &lt;div class=&quot;month-display&quot;&gt;October 2025&lt;/div&gt;
+                                &lt;button class=&quot;month-arrow next&quot; aria-label=&quot;Next message&quot;&gt;
+                                    &lt;svg width=&quot;24&quot; height=&quot;24&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;
+                                        &lt;path d=&quot;M9 18l6-6-6-6&quot; /&gt;
+                                    &lt;/svg&gt;
+                                &lt;/button&gt;
+                            &lt;/div&gt;
+                            &lt;div class=&quot;message-slider&quot;&gt;
+                                                                &lt;div class=&quot;message&quot; data-month=&quot;2025-10&quot; data-display=&quot;October 2025&quot; data-drr-code=&quot;2025-2026&quot; data-drr-name=&quot;Peter Mwarangu&quot; data-drr-role=&quot;DRR&quot; data-drr-image=&quot;assets/images/profiles/peter-mwarangu-1.jpg&quot;&gt;
+                                    &lt;blockquote class=&quot;drr-quote&quot;&gt;
+                                                                                &lt;p&gt;Fellow Rotarians, Rotaractors, and Esteemed Partners in District 9212, As we embrace the vibrant energy of October, I am filled with an overwhelming sense of pride and optimism. The spirit of service you have demonstrated over the past month is a powerful testament to what we can achieve when we unite for good. September, under the theme of Basic Education and Literacy, was a magnificent showcase of our collective power. The projects you undertook were not just activities; they were transformative acts of service that will resonate for years to come. ● The Rotaract Club of Ngong Road brought a &amp;#039;Colors of Change&amp;#039; to Milimani Primary, literally and figuratively brightening the future for young learners. ● The Rotaract Club of Athi-River, with &amp;#039;Canvas of Literacy 2.0,&amp;#039; tackled a critical need by revitalizing a science lab, thereby unlocking the potential of future scientists and innovators. ● The Rotaract Club of Milimani addressed urgent needs through the Longopito Project, bringing dignity and essential resources to a primary school in Isiolo County. My official DRR visits to the Nakuru and Coast regions further illuminated this truth. I witnessed firsthand the vibrancy, passion, and unwavering &amp;#039;Rotary Spirit&amp;#039; in our Rotaractors. The impact you are making is real, tangible, and deeply inspiring. I eagerly anticipate continuing these visits this month to connect with more of you and witness your fantastic work. Furthermore, the successful rollout of the Regional Mini-RYLAs in Nakuru, Coast, and Western Kenya, empowering over 300 young leaders with crucial knowledge on Financial Literacy and Mental Wellness, underscores our commitment to holistic development. We are not just serving communities; we are investing in the leaders who will shape them. This period of great impact has also been a time of somber reflection, as we mourned the passing of dear Rotarians who served alongside us. While we grieve their loss, we are comforted by a powerful truth: their service in Rotary allowed them the extraordinary opportunity to leave this world a better place. Their legacy lives on in every classroom painted, every laboratory equipped, every community empowered, and in every child protected from polio. They have passed the torch to us, and it is our duty to carry it with even greater determination.&lt;/p&gt;
+                                                                                                                        &lt;p&gt;October: A Dual Call to Unite for Economic Empowerment and a Polio-Free World. As we turn the page to October, we are presented with a dual theme that calls for our focused action: Community Economic Development and Polio Eradication. This month, we are challenged to empower communities from within. Let us champion projects that foster entrepreneurship, support local artisans, provide financial literacy training, and create sustainable livelihoods. When we strengthen a community&amp;#039;s economy, we build its resilience, dignity, and self-reliance. Let&amp;#039;s &amp;#039;Make It Happen&amp;#039; by being the catalysts for local economic growth. Simultaneously, we continue our decades-long fight to eradicate polio. This fight is a hallmark of Rotary&amp;#039;s global impact, and we are on the brink of one of humanity&amp;#039;s greatest public health victories. But being *almost* there is not enough. The final push requires our unwavering commitment and resources. Our Call to Action: Give, Serve, and Live the Rotary Spirit To continue this vital work—from building labs in Athi-River to ending polio worldwide—we need a strong foundation. &amp;#039;The Rotary Foundation&amp;#039; is that bedrock. It is the engine that powers our grants, funds our projects, and supplies the vaccines that protect children from polio.I urge each one of you—Rotarians, Rotaractors, and our valued Partners—to &amp;#039;give generously to The Rotary Foundation&amp;#039;. Every contribution, no matter the size, is a brick in the foundation of a better world. It is an investment in a child&amp;#039;s education, a family&amp;#039;s livelihood, and a future free from the threat of polio. Let us live in the true spirit of Rotary: Service Above Self. Let us unite for good, not just in words, but in impactful, lasting action. Continue to paint your communities with the colors of change. Continue to build the canvases of a brighter future. Continue to fight for a world where no child suffers from a preventable disease. Together, we are not just making a difference. We are Making It Happen.&lt;/p&gt;
+                                                                                                                        &lt;footer&gt;Peter Mwarangu&lt;br/&gt;District Rotaract Representative&lt;/footer&gt;
+                                                                            &lt;/blockquote&gt;
+                                &lt;/div&gt;
+                                                                &lt;div class=&quot;message&quot; data-month=&quot;2025-09&quot; data-display=&quot;September 2025&quot; data-drr-code=&quot;2025-2026&quot; data-drr-name=&quot;Peter Mwarangu&quot; data-drr-role=&quot;DRR&quot; data-drr-image=&quot;assets/images/profiles/peter-mwarangu-1.jpg&quot;&gt;
+                                    &lt;blockquote class=&quot;drr-quote&quot;&gt;
+                                                                                &lt;p&gt;Hello Fellow Rotarians and Rotaractors, Happy September! As we begin this new month, I want to extend a heartfelt welcome to all our new members who joined us during August, which was a fantastic month for membership growth and development. With over 86 new members inducted and a new club chartered, our district is stronger and more vibrant than ever. We marked the end of August with a memorable homecoming and my heart is full for the love and support that was evident in the turn out. Our collective commitment to service is truly infectious, and your dedication is a clear sign that we will achieve tremendous growth this year. I had the opportunity to review some research on our education projects, and it&amp;#039;s clear that your kind hearts and hands are creating sustainable change. We&amp;#039;re not just providing a quick fix; we&amp;#039;re building a lasting ecosystem for learning.&lt;/p&gt;
+                                                                                                                        &lt;p&gt;I recall my high school days during the holidays, when I frequented the Malindi National Library. I would immerse myself in a wide array of books, which left me feeling better equipped and more knowledgeable when school resumed. That library was not only a valuable source of information but also a constructive way to occupy my time during the holidays, keeping me away from negative influences. Much later I came to learn that the library was established and supported by the Rotary Club of Malindi. Truly, our work goes beyond buildings. We are focused on the quality of education itself, with initiatives that include training teachers, running literacy programs for foundational skills, and bridging the digital divide by setting up computer labs. We are also breaking down the financial barriers to education by providing scholarships and offering vocational training that gives young people a direct path to employment and self-sufficiency.&lt;/p&gt;
+                                                                                                                        &lt;footer&gt;Peter Mwarangu&lt;br/&gt;District Rotaract Representative&lt;/footer&gt;
+                                                                            &lt;/blockquote&gt;
+                                &lt;/div&gt;
+                                                                &lt;div class=&quot;message&quot; data-month=&quot;2025-08&quot; data-display=&quot;August 2025&quot; data-drr-code=&quot;2025-2026&quot; data-drr-name=&quot;Peter Mwarangu&quot; data-drr-role=&quot;DRR&quot; data-drr-image=&quot;assets/images/profiles/peter-mwarangu-1.jpg&quot;&gt;
+                                    &lt;blockquote class=&quot;drr-quote&quot;&gt;
+                                                                                &lt;p&gt;July marked a vibrant start to the Rotary year, with 25+ clubs across the district hosting grand installation ceremonies. New presidents and their boards took office, ushering in a promising chapter for Rotaract leadership. We also celebrated a surge in membership. Many clubs achieved up to 80% of the target to induct 8 new members. This impressive growth underscores Rotaract&amp;#039;s relevance and appeal. But growth is more than just numbers. A great Rotaract club is a family where members feel seen, supported, and valued. It&amp;#039;s built on the little things: checking on each other, celebrating wins, and showing up in tough times. When your club becomes a home, members become invested for the long haul and stay not out of obligation, but love.&lt;/p&gt;
+                                                                                                                        &lt;p&gt;As we welcome new faces, let&amp;#039;s also focus on nurturing high-value, quality members those who are present, passionate, and principled. Members who live the Four-Way Test: 1. Is it the TRUTH? Lead with integrity and transparency. 2. Is it FAIR to all concerned? Champion equity and inclusivity. 3. Will it build GOODWILL and BETTER FRIENDSHIPS? Strengthen every bond through every interaction. 4. Will it be BENEFICIAL to all concerned? Think beyond yourself. This August, let&amp;#039;s build stronger clubs by telling our stories, inviting others in, and creating spaces of impact and belonging. Rotaract doesn&amp;#039;t just happen. You Make It Happen.&lt;/p&gt;
+                                                                                                                        &lt;footer&gt;Peter Mwarangu&lt;br/&gt;District Rotaract Representative&lt;/footer&gt;
+                                                                            &lt;/blockquote&gt;
+                                &lt;/div&gt;
+                                                                &lt;div class=&quot;message&quot; data-month=&quot;2025-07&quot; data-display=&quot;July 2025&quot; data-drr-code=&quot;2025-2026&quot; data-drr-name=&quot;Peter Mwarangu&quot; data-drr-role=&quot;DRR&quot; data-drr-image=&quot;assets/images/profiles/peter-mwarangu-1.jpg&quot;&gt;
+                                    &lt;blockquote class=&quot;drr-quote&quot;&gt;
+                                                                                &lt;p&gt;Dear Rotaractors of D9212, Welcome to July, a month of new beginnings and bold transitions as we usher in a new Rotary Year. It&amp;#039;s our moment to rise, to lead with purpose, and to Make It Happen. This month, we align with Rotary&amp;#039;s focus on Maternal and Child Health, a cause that reminds us that real impact begins where life begins. As Rotaractors, we hold the power to shape healthier, safer communities where every mother and child can thrive.&lt;/p&gt;
+                                                                                                                        &lt;p&gt;Rotary International President&amp;#039;s call to Unite for Good challenges us to bridge divides, collaborate across clubs and countries, and serve more powerfully than ever. Let this year be defined by unity, kindness, and meaningful action where partnerships grow stronger and service becomes our common language. To our incoming leaders: Lead boldly and serve with heart. To every Rotaractor across District 9212: your voice, your vision, and your drive will shape the future. This is not just another Rotary year — it&amp;#039;s your moment to create lasting change. Together, with passion and purpose, let&amp;#039;s Make It Happen.&lt;/p&gt;
+                                                                                                                        &lt;footer&gt;Peter Mwarangu&lt;br/&gt;District Rotaract Representative&lt;/footer&gt;
+                                                                            &lt;/blockquote&gt;
+                                &lt;/div&gt;
+                                                                &lt;div class=&quot;message&quot; data-month=&quot;2025-06&quot; data-display=&quot;June 2025&quot; data-drr-code=&quot;2024-2025&quot; data-drr-name=&quot;Hiwot Nekatibeb&quot; data-drr-role=&quot;PDRR&quot; data-drr-image=&quot;assets/images/profiles/hiwot-nekatibeb-art.png&quot;&gt;
+                                    &lt;blockquote class=&quot;drr-quote&quot;&gt;
+                                                                                &lt;p&gt;As we close the 2024 - 2025 Rotary year, I want to express my deepest gratitude to every Rotaractor across District 9212. Your resilience, creativity, and commitment have defined a year filled with progress and purpose. From local initiatives to cross-border collaborations, you have shown what it means to serve above self. Together, we&amp;#039;’&amp;#039;ve embraced change, uplifted communities, and built a stronger, more united Rotaract.&lt;/p&gt;
+                                                                                                                        &lt;p&gt;As I sign off, I urge you to carry forward this momentum. Support your new leaders, amplify your impact, and keep challenging what&amp;#039;’&amp;#039;s possible. Our journey doesn&amp;#039;’&amp;#039;t end—it evolves. Thank you for the honor of serving as your District Rotaract Representative.&lt;/p&gt;
+                                                                                                                        &lt;footer&gt;Hiwot Nekatibeb&lt;br/&gt;Past District Rotaract Representative&lt;/footer&gt;
+                                                                            &lt;/blockquote&gt;
+                                &lt;/div&gt;
+                                                            &lt;/div&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/section&gt;
+        
+                &lt;section class=&quot;section testimonials-section&quot;&gt;
+            &lt;div class=&quot;container&quot;&gt;
+                &lt;h2 class=&quot;section-title&quot;&gt;What Our Members Say&lt;/h2&gt;
+                &lt;p class=&quot;text-center text-lg&quot; style=&quot;margin-bottom: var(--space-lg);&quot;&gt;Hear from Rotaractors about their experiences&lt;/p&gt;
+
+                &lt;div class=&quot;testimonials-slider&quot;&gt;
+                                        &lt;div class=&quot;testimonial active&quot;&gt;
+                        &lt;div class=&quot;testimonial-content&quot;&gt;
+                                                        &lt;img src=&quot;assets/images/profiles/outline.png&quot; alt=&quot;Sarah K.&quot; class=&quot;author-t-image&quot; loading=&quot;lazy&quot; onerror=&quot;this.onerror=null;this.src='assets/images/profiles/outline.png';&quot;&gt;
+                            &lt;div class=&quot;author-t-name&quot;&gt;Sarah K.&lt;/div&gt;
+                            &lt;blockquote&gt;
+                                &lt;p&gt;&lt;span class=&quot;quote-start&quot;&gt;&quot;&lt;/span&gt;Rotaract has transformed my life. The leadership skills I&amp;#039;ve gained and the friendships I&amp;#039;ve made are invaluable. Every service project reminds me that we can make a real difference in our communities.&lt;span class=&quot;quote-end&quot;&gt;&quot;&lt;/span&gt;&lt;/p&gt;
+                            &lt;/blockquote&gt;
+                            &lt;div class=&quot;testimonial-author&quot;&gt;
+                                &lt;div class=&quot;author-t-info&quot;&gt;
+                                    &lt;div class=&quot;dotted-line&quot;&gt;&lt;/div&gt;
+                                    &lt;div class=&quot;author-t-title&quot;&gt;President, Rotaract Club of Nairobi&lt;/div&gt;
+                                &lt;/div&gt;
+                            &lt;/div&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                                        &lt;div class=&quot;testimonial&quot;&gt;
+                        &lt;div class=&quot;testimonial-content&quot;&gt;
+                                                        &lt;img src=&quot;assets/images/profiles/outline.png&quot; alt=&quot;David M.&quot; class=&quot;author-t-image&quot; loading=&quot;lazy&quot; onerror=&quot;this.onerror=null;this.src='assets/images/profiles/outline.png';&quot;&gt;
+                            &lt;div class=&quot;author-t-name&quot;&gt;David M.&lt;/div&gt;
+                            &lt;blockquote&gt;
+                                &lt;p&gt;&lt;span class=&quot;quote-start&quot;&gt;&quot;&lt;/span&gt;Through Rotaract, I&amp;#039;ve had opportunities to work on projects that address real community needs while developing professional skills that have helped me in my career. It&amp;#039;s the perfect blend of service and self-development.&lt;span class=&quot;quote-end&quot;&gt;&quot;&lt;/span&gt;&lt;/p&gt;
+                            &lt;/blockquote&gt;
+                            &lt;div class=&quot;testimonial-author&quot;&gt;
+                                &lt;div class=&quot;author-t-info&quot;&gt;
+                                    &lt;div class=&quot;dotted-line&quot;&gt;&lt;/div&gt;
+                                    &lt;div class=&quot;author-t-title&quot;&gt;District Committee Member&lt;/div&gt;
+                                &lt;/div&gt;
+                            &lt;/div&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                                        &lt;div class=&quot;testimonial&quot;&gt;
+                        &lt;div class=&quot;testimonial-content&quot;&gt;
+                                                        &lt;img src=&quot;assets/images/profiles/outline.png&quot; alt=&quot;Amina J.&quot; class=&quot;author-t-image&quot; loading=&quot;lazy&quot; onerror=&quot;this.onerror=null;this.src='assets/images/profiles/outline.png';&quot;&gt;
+                            &lt;div class=&quot;author-t-name&quot;&gt;Amina J.&lt;/div&gt;
+                            &lt;blockquote&gt;
+                                &lt;p&gt;&lt;span class=&quot;quote-start&quot;&gt;&quot;&lt;/span&gt;The international network of Rotaract has given me friends across continents and perspectives I could never have gained otherwise. It&amp;#039;s amazing to be part of a global movement of young leaders.&lt;span class=&quot;quote-end&quot;&gt;&quot;&lt;/span&gt;&lt;/p&gt;
+                            &lt;/blockquote&gt;
+                            &lt;div class=&quot;testimonial-author&quot;&gt;
+                                &lt;div class=&quot;author-t-info&quot;&gt;
+                                    &lt;div class=&quot;dotted-line&quot;&gt;&lt;/div&gt;
+                                    &lt;div class=&quot;author-t-title&quot;&gt;International Service Director&lt;/div&gt;
+                                &lt;/div&gt;
+                            &lt;/div&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                    
+                    &lt;div class=&quot;testimonial-control prev&quot; aria-label=&quot;Previous testimonial&quot;&gt;
+                        &lt;i class=&quot;fas fa-chevron-left&quot;&gt;&lt;/i&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;testimonial-control next&quot; aria-label=&quot;Next testimonial&quot;&gt;
+                        &lt;i class=&quot;fas fa-chevron-right&quot;&gt;&lt;/i&gt;
+                    &lt;/div&gt;
+
+                    &lt;div class=&quot;testimonial-indicators&quot;&gt;
+                                                &lt;div class=&quot;indicator active&quot; aria-label=&quot;Go to testimonial 1&quot;&gt;&lt;/div&gt;
+                                                &lt;div class=&quot;indicator&quot; aria-label=&quot;Go to testimonial 2&quot;&gt;&lt;/div&gt;
+                                                &lt;div class=&quot;indicator&quot; aria-label=&quot;Go to testimonial 3&quot;&gt;&lt;/div&gt;
+                                            &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/section&gt;
+        
+                &lt;section class=&quot;classic-slider-section&quot;&gt;
+            &lt;div style=&quot;padding: 6rem 0 0.5rem 0;&quot;&gt;
+                &lt;div class=&quot;classic-slider-header&quot;&gt;
+                    &lt;h2 class=&quot;section-title&quot;&gt;Events Billboard&lt;/h2&gt;
+                    &lt;p class=&quot;text-center text-lg&quot; style=&quot;margin-bottom: var(--space-xl);&quot;&gt;Join us for our engaging activities and meetings&lt;/p&gt;
+                &lt;/div&gt;
+
+                &lt;div class=&quot;container&quot;&gt;
+                    &lt;div class=&quot;slider-container&quot;&gt;
+                        &lt;div class=&quot;activity-card-slider&quot;&gt;
+                            &lt;div class=&quot;activity-slider-card&quot; id=&quot;slider-card-events&quot;&gt;&lt;/div&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;slider-controls&quot;&gt;
+                        &lt;a href=&quot;events&quot; class=&quot;view-all&quot;&gt;View All Events&lt;/a&gt;
+                        &lt;div class=&quot;slider-nav&quot;&gt;
+                            &lt;button class=&quot;slider-prev&quot; data-slider=&quot;events&quot;&gt;&lt;i class=&quot;fas fa-chevron-left&quot;&gt;&lt;/i&gt;&lt;/button&gt;
+                            &lt;button class=&quot;slider-next&quot; data-slider=&quot;events&quot;&gt;&lt;i class=&quot;fas fa-chevron-right&quot;&gt;&lt;/i&gt;&lt;/button&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/section&gt;
+        
+                &lt;section class=&quot;classic-slider-section&quot; style=&quot;background-color: var(--primary-extra-light);&quot;&gt;
+            &lt;div style=&quot;padding: 6rem 0 0.5rem 0;&quot;&gt;
+                &lt;div class=&quot;classic-slider-header&quot;&gt;
+                    &lt;h2 class=&quot;section-title&quot;&gt;Featured Projects&lt;/h2&gt;
+                    &lt;p class=&quot;text-center text-lg&quot; style=&quot;margin-bottom: var(--space-xl);&quot;&gt;See how we're making a difference in our communities&lt;/p&gt;
+                &lt;/div&gt;
+
+                &lt;div class=&quot;container&quot;&gt;
+                    &lt;div class=&quot;slider-container&quot;&gt;
+                        &lt;div class=&quot;activity-card-slider&quot;&gt;
+                            &lt;div class=&quot;activity-slider-card&quot; id=&quot;slider-card-projects&quot;&gt;&lt;/div&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;slider-controls&quot;&gt;
+                        &lt;a href=&quot;projects&quot; class=&quot;view-all&quot;&gt;View All Projects&lt;/a&gt;
+                        &lt;div class=&quot;slider-nav&quot;&gt;
+                            &lt;button class=&quot;slider-prev&quot; data-slider=&quot;projects&quot;&gt;&lt;i class=&quot;fas fa-chevron-left&quot;&gt;&lt;/i&gt;&lt;/button&gt;
+                            &lt;button class=&quot;slider-next&quot; data-slider=&quot;projects&quot;&gt;&lt;i class=&quot;fas fa-chevron-right&quot;&gt;&lt;/i&gt;&lt;/button&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/section&gt;
+        
+                &lt;section class=&quot;section join-section&quot; style=&quot;background: var(--gradient-secondary); color: var(--white);&quot;&gt;
+            &lt;div class=&quot;container&quot;&gt;
+                &lt;div class=&quot;join-grid&quot;&gt;
+                    &lt;div class=&quot;join-content&quot;&gt;
+                        &lt;h2 class=&quot;section-title&quot; style=&quot;color: var(--white);&quot;&gt;Ready to Make a Difference?&lt;/h2&gt;
+                        &lt;p class=&quot;text-center text-lg&quot; style=&quot;margin-bottom: 3rem;&quot;&gt;Join Rotaract District 9212 and become part of a global network of young leaders creating positive change in their communities.&lt;/p&gt;
+                                                &lt;div class=&quot;join-cta&quot;&gt;
+                                                        &lt;a href=&quot;get-involved&quot; class=&quot;button&quot;&gt;
+                                Get Involved                            &lt;/a&gt;
+                                                        &lt;a href=&quot;about-us&quot; class=&quot;button button-outline&quot;&gt;
+                                Learn More                            &lt;/a&gt;
+                                                    &lt;/div&gt;
+                                            &lt;/div&gt;
+                    &lt;div class=&quot;join-image&quot;&gt;
+                        &lt;img src=&quot;assets/images/misc/community.jpg&quot; alt=&quot;Rotaract members celebrating&quot; loading=&quot;lazy&quot;&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/section&gt;
+        
+                &lt;div&gt;
+            &lt;section class=&quot;section blog-x-section&quot;&gt;
+                &lt;div class=&quot;container&quot;&gt;
+                    &lt;h2 class=&quot;section-title&quot;&gt;Latest News &amp; Updates&lt;/h2&gt;
+                    &lt;p class=&quot;text-center text-lg&quot; style=&quot;margin-bottom: var(--space-lg);&quot;&gt;Stay informed about our activities and impact&lt;/p&gt;
+
+                    &lt;div class=&quot;blog-x-grid&quot;&gt;
+                                                &lt;article class=&quot;blog-x-card&quot;&gt;
+                            &lt;a href=&quot;blog?id=MzEyNDU2Nzg5&quot; style=&quot;text-decoration: none;&quot;&gt;
+                                &lt;div class=&quot;blog-x-image&quot;&gt;
+                                    &lt;img src=&quot;assets/images/blogs/4483.png&quot; alt=&quot;Behind the Scenes: Our Blood Donation Drive Success&quot; loading=&quot;lazy&quot;&gt;
+                                    &lt;div class=&quot;blog-x-date&quot;&gt;
+                                        &lt;i class=&quot;fas fa-calendar-alt&quot;&gt;&lt;/i&gt; Mar 28, 2025                                    &lt;/div&gt;
+                                &lt;/div&gt;
+                                &lt;div class=&quot;blog-x-content&quot;&gt;
+                                    &lt;div class=&quot;blog-x-body&quot;&gt;
+                                        &lt;span class=&quot;blog-x-category&quot;&gt;Service Projects&lt;/span&gt;
+                                        &lt;h3 class=&quot;blog-x-title&quot;&gt;Behind the Scenes: Our Blood Donation Drive Success&lt;/h3&gt;
+                                        &lt;p class=&quot;blog-x-excerpt&quot;&gt;How we organized a district-wide blood donation campaign that collected over 500 units, potentially saving hundreds of lives in our communities.&lt;/p&gt;
+                                    &lt;/div&gt;
+
+                                    &lt;div class=&quot;blog-x-meta&quot;&gt;
+                                        &lt;div class=&quot;blog-x-author&quot;&gt;
+                                            &lt;img src=&quot;assets/images/blogs/authors/female-1.png&quot; alt=&quot;Sarah Johnson&quot; class=&quot;author-avatar&quot; loading=&quot;lazy&quot;&gt;
+                                            &lt;span class=&quot;author-name&quot;&gt;Sarah Johnson&lt;/span&gt;
+                                        &lt;/div&gt;
+                                        &lt;div class=&quot;read-time&quot;&gt;
+                                            &lt;i class=&quot;fas fa-clock&quot;&gt;&lt;/i&gt; 6 min
+                                        &lt;/div&gt;
+                                    &lt;/div&gt;
+                                &lt;/div&gt;
+                            &lt;/a&gt;
+                        &lt;/article&gt;
+                                                &lt;article class=&quot;blog-x-card&quot;&gt;
+                            &lt;a href=&quot;blog?id=MjEzNDU2Nzg5&quot; style=&quot;text-decoration: none;&quot;&gt;
+                                &lt;div class=&quot;blog-x-image&quot;&gt;
+                                    &lt;img src=&quot;assets/images/blogs/2428.png&quot; alt=&quot;5 Leadership Lessons From Our District Conference&quot; loading=&quot;lazy&quot;&gt;
+                                    &lt;div class=&quot;blog-x-date&quot;&gt;
+                                        &lt;i class=&quot;fas fa-calendar-alt&quot;&gt;&lt;/i&gt; Apr 10, 2025                                    &lt;/div&gt;
+                                &lt;/div&gt;
+                                &lt;div class=&quot;blog-x-content&quot;&gt;
+                                    &lt;div class=&quot;blog-x-body&quot;&gt;
+                                        &lt;span class=&quot;blog-x-category&quot;&gt;Leadership&lt;/span&gt;
+                                        &lt;h3 class=&quot;blog-x-title&quot;&gt;5 Leadership Lessons From Our District Conference&lt;/h3&gt;
+                                        &lt;p class=&quot;blog-x-excerpt&quot;&gt;Key takeaways from our annual gathering that brought together Rotaractors from across the district for leadership development and service planning.&lt;/p&gt;
+                                    &lt;/div&gt;
+
+                                    &lt;div class=&quot;blog-x-meta&quot;&gt;
+                                        &lt;div class=&quot;blog-x-author&quot;&gt;
+                                            &lt;img src=&quot;assets/images/blogs/authors/male-1.png&quot; alt=&quot;David M.&quot; class=&quot;author-avatar&quot; loading=&quot;lazy&quot;&gt;
+                                            &lt;span class=&quot;author-name&quot;&gt;David M.&lt;/span&gt;
+                                        &lt;/div&gt;
+                                        &lt;div class=&quot;read-time&quot;&gt;
+                                            &lt;i class=&quot;fas fa-clock&quot;&gt;&lt;/i&gt; 5 min
+                                        &lt;/div&gt;
+                                    &lt;/div&gt;
+                                &lt;/div&gt;
+                            &lt;/a&gt;
+                        &lt;/article&gt;
+                                                &lt;article class=&quot;blog-x-card&quot;&gt;
+                            &lt;a href=&quot;blog?id=MTIzNDU2Nzg5&quot; style=&quot;text-decoration: none;&quot;&gt;
+                                &lt;div class=&quot;blog-x-image&quot;&gt;
+                                    &lt;img src=&quot;assets/images/blogs/1234.png&quot; alt=&quot;How Our District&amp;#039;s Clean Water Initiative Changed a Community&quot; loading=&quot;lazy&quot;&gt;
+                                    &lt;div class=&quot;blog-x-date&quot;&gt;
+                                        &lt;i class=&quot;fas fa-calendar-alt&quot;&gt;&lt;/i&gt; Apr 15, 2025                                    &lt;/div&gt;
+                                &lt;/div&gt;
+                                &lt;div class=&quot;blog-x-content&quot;&gt;
+                                    &lt;div class=&quot;blog-x-body&quot;&gt;
+                                        &lt;span class=&quot;blog-x-category&quot;&gt;Service Projects&lt;/span&gt;
+                                        &lt;h3 class=&quot;blog-x-title&quot;&gt;How Our District&amp;#039;s Clean Water Initiative Changed a Community&lt;/h3&gt;
+                                        &lt;p class=&quot;blog-x-excerpt&quot;&gt;An in-depth look at how Rotaractors from across District 9212 collaborated to bring clean drinking water to over 5,000 people in rural Kenya, and the lasting impact it&amp;#039;s had on the community.&lt;/p&gt;
+                                    &lt;/div&gt;
+
+                                    &lt;div class=&quot;blog-x-meta&quot;&gt;
+                                        &lt;div class=&quot;blog-x-author&quot;&gt;
+                                            &lt;img src=&quot;assets/images/blogs/authors/female-1.png&quot; alt=&quot;Sarah Johnson&quot; class=&quot;author-avatar&quot; loading=&quot;lazy&quot;&gt;
+                                            &lt;span class=&quot;author-name&quot;&gt;Sarah Johnson&lt;/span&gt;
+                                        &lt;/div&gt;
+                                        &lt;div class=&quot;read-time&quot;&gt;
+                                            &lt;i class=&quot;fas fa-clock&quot;&gt;&lt;/i&gt; 8 min
+                                        &lt;/div&gt;
+                                    &lt;/div&gt;
+                                &lt;/div&gt;
+                            &lt;/a&gt;
+                        &lt;/article&gt;
+                                            &lt;/div&gt;
+
+                    &lt;div class=&quot;section-cta text-center&quot;&gt;
+                        &lt;a href=&quot;blogs&quot; class=&quot;button&quot;&gt;View All Posts&lt;/a&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/section&gt;
+
+            &lt;script&gt;
+            document.addEventListener('DOMContentLoaded', function() {
+                const blogCards = document.querySelectorAll('.blog-x-card');
+
+                blogCards.forEach(card =&gt; {
+                    card.addEventListener('mouseenter', () =&gt; {
+                        card.style.transform = 'translateY(-10px)';
+                        card.style.boxShadow = '0 15px 30px rgba(0,0,0,0.1)';
+                    });
+
+                    card.addEventListener('mouseleave', () =&gt; {
+                        card.style.transform = '';
+                        card.style.boxShadow = '';
+                    });
+                });
+            });
+            &lt;/script&gt;
+        &lt;/div&gt;
+            &lt;/main&gt;
+
+    &lt;style&gt;
+.newsletter-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-xl);
+    align-items: center;
+}
+
+.newsletter-form .form-group {
+    display: flex;
+    gap: var(--space-sm);
+    flex-wrap: wrap;
+}
+
+.newsletter-form input {
+    flex: 1;
+    padding: var(--space-sm);
+    border: 1px solid var(--light-gray);
+    border-radius: var(--radius-md);
+    background-color: var(--white);
+    color: var(--black);
+    box-shadow: var(--shadow-sm);
+    font-family: var(--font-primary);
+    font-size: var(--base-font-size);
+}
+
+.newsletter-form input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(212, 19, 103, 0.2);
+}
+
+.form-note {
+    margin-top: var(--space-xs);
+    color: var(--medium-gray);
+}
+
+.form-note small {
+    font-size: 0.895rem;
+}
+
+#name_sub {
+    display: none;
+    opacity: 0;
+    transform: translateY(-8px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+#name_sub.fade-in {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (max-width: 1024px) {
+    .newsletter-inner {
+        grid-template-columns: 1fr;
+        gap: var(--space-lg);
+    }
+}
+
+.footer {
+    padding: 6rem 0;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.footer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 200%;
+    height: 200%;
+    opacity: 0.7;
+    background: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiPjxkZWZzPjxwYXR0ZXJuIGlkPSJwYXR0ZXJuIiB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHBhdHRlcm5UcmFuc2Zvcm09InJvdGF0ZSg0NSkiPjxyZWN0IHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjA1KSIvPjwvcGF0dGVybj48L2RlZnM+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNwYXR0ZXJuKSIvPjwvc3ZnPg==');
+    animation: scrollPattern 100s linear infinite;
+}
+
+@keyframes scrollPattern {
+    0% {
+        transform: translateY(0);
+    }
+
+    100% {
+        transform: translateY(-50%);
+    }
+}
+
+#theme-toggle {
+    position: absolute;
+    bottom: 0;
+    right: 50%;
+    transform: translateX(50%);
+    width: 80px;
+    height: 45px;
+    background: var(--light-gray);
+    border: none;
+    outline: none;
+    cursor: pointer;
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    box-shadow: var(--shadow-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background var(--transition-medium), transform var(--transition-medium);
+}
+
+#theme-toggle:hover {
+    transform: translateX(50%) scale(1.1);
+}
+
+#theme-toggle i {
+    color: var(--accent);
+    font-size: 1.6rem;
+    transition: transform var(--transition-medium);
+}
+
+html.dark-mode #theme-toggle i {
+    transform: rotate(180deg);
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    position: relative;
+    z-index: 1;
+}
+
+.footer-brand {
+    text-align: center;
+    padding-bottom: 3rem;
+    margin-bottom: 3rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-logo {
+
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: white;
+    display: inline-block;
+    text-decoration: none;
+    transition: all var(--transition-medium);
+}
+
+.footer-logo:hover {
+    color: var(--accent) !important;
+    transform: translateY(-3px);
+    text-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.footer-about {
+    max-width: 600px;
+    margin: 0 auto 2rem;
+    font-size: 1.1rem;
+    opacity: 0.9;
+    line-height: 1.7;
+}
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    color: white;
+    font-size: 1.2rem;
+    transition: all var(--transition-medium);
+}
+
+.social-link:hover {
+    background: var(--off-white);
+    color: var(--primary);
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-primary);
+    text-decoration: none;
+}
+
+.footer-links {
+    padding-bottom: 3rem;
+    margin-bottom: 3rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.links-title {
+    color: white !important;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.links-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem 3rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.footer-link {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: all var(--transition-fast);
+    position: relative;
+    padding: 0.5rem 0;
+}
+
+.footer-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--highlight-light);
+    transition: width var(--transition-medium);
+}
+
+.footer-link:hover {
+    color: var(--highlight-light) !important;
+    opacity: 0.9;
+    text-decoration: none;
+}
+
+.footer-link:hover::after {
+    width: 100%;
+    background: var(--highlight-light) !important;
+}
+
+.footer-link.active {
+    color: var(--accent-dark);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.footer-link.active::after {
+    background: var(--accent-dark);
+    width: 100%;
+}
+
+.footer-link.active:hover {
+    text-decoration: none;
+}
+
+.footer-link.active:hover::after {
+    width: 100%;
+}
+
+.footer-bottom {
+    text-align: center;
+}
+
+.copyright {
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+    opacity: 0.8;
+}
+
+.designer {
+    font-size: 0.9rem;
+    opacity: 0.7;
+    margin-bottom: 0;
+}
+
+.designer a {
+    color: white;
+    text-decoration: none;
+    transition: all var(--transition-fast);
+}
+
+.designer a:hover {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .footer {
+        padding: 4rem 0;
+    }
+
+    .footer-about {
+        font-size: 1rem;
+    }
+
+    .links-grid {
+        gap: 1rem 2rem;
+    }
+
+    .footer-link {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-logo {
+        font-size: 2rem;
+    }
+
+    .footer-social {
+        gap: 1rem;
+    }
+
+    .social-link {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+
+    .links-grid {
+        gap: 1rem;
+    }
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: -50px;
+    right: var(--space-lg);
+    width: 50px;
+    height: 50px;
+    background-color: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: var(--radius-round);
+    cursor: pointer;
+    z-index: 99;
+    transition: all var(--transition-medium);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow-md);
+}
+
+.back-to-top.show {
+    bottom: var(--space-lg);
+}
+
+.back-to-top:hover {
+    background-color: var(--primary-dark);
+    transform: translateY(-3px);
+}
+
+.grecaptcha-badge {
+    top: 0 !important;
+    bottom: 0 !important;
+}
+
+.button_sub {
+    min-width: 140px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow-sm);
+}
+&lt;/style&gt;
+
+&lt;div class=&quot;section newsletter-section&quot; style=&quot;background-color: var(--light-gray);&quot;&gt;
+    &lt;div class=&quot;container&quot;&gt;
+        &lt;div class=&quot;newsletter-inner&quot;&gt;
+            &lt;div class=&quot;newsletter-content&quot;&gt;
+                &lt;h2&gt;Stay Updated&lt;/h2&gt;
+                &lt;p&gt;Subscribe to our newsletter to receive updates on events, projects, and opportunities to get involved.&lt;/p&gt;
+            &lt;/div&gt;
+            &lt;form class=&quot;newsletter-form&quot; aria-label=&quot;Newsletter subscription form&quot; data-action=&quot;NEWSLETTER&quot; data-email-value=&quot;&quot;&gt;
+                &lt;div class=&quot;form-group&quot;&gt;
+                    &lt;label for=&quot;email_sub&quot; class=&quot;sr-only&quot;&gt;Email Address&lt;/label&gt;
+                    &lt;input type=&quot;email&quot; id=&quot;email_sub&quot; name=&quot;email&quot; placeholder=&quot;Your email address&quot; required&gt;
+                    &lt;label for=&quot;name_sub&quot; class=&quot;sr-only&quot;&gt;Name&lt;/label&gt;
+                    &lt;input type=&quot;text&quot; id=&quot;name_sub&quot; name=&quot;name&quot; placeholder=&quot;Your name&quot; disabled&gt;
+                    &lt;button type=&quot;submit&quot; class=&quot;button button_sub&quot;&gt;
+                        &lt;i class=&quot;fas fa-envelope&quot;&gt;&lt;/i&gt;
+                    &lt;/button&gt;
+                &lt;/div&gt;
+                &lt;div class=&quot;form-note&quot;&gt;
+                    &lt;small&gt;We respect your privacy. Unsubscribe at any time.&lt;/small&gt;
+                &lt;/div&gt;
+            &lt;/form&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;footer class=&quot;footer&quot;&gt;
+    &lt;div class=&quot;footer-container&quot;&gt;
+        &lt;div class=&quot;footer-brand&quot;&gt;
+            &lt;a href=&quot;index&quot; class=&quot;footer-logo&quot;&gt;Rotaract District 9212&lt;/a&gt;
+            &lt;p class=&quot;footer-about&quot;&gt;
+                Rotaract District 9212 is a global network of young leaders who are developing innovative solutions to the world's most pressing challenges. We unite young people to take action through service, leadership development, and fellowship.            &lt;/p&gt;
+
+                        &lt;div class=&quot;footer-social&quot;&gt;
+                                                &lt;a href=&quot;https://web.facebook.com/rotaractdca9212&quot; class=&quot;social-link&quot; aria-label=&quot;facebook&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
+                    &lt;i class=&quot;fab fa-facebook-f&quot;&gt;&lt;/i&gt;
+                &lt;/a&gt;
+                                                &lt;a href=&quot;https://x.com/rotaract_d9212&quot; class=&quot;social-link&quot; aria-label=&quot;twitter&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
+                    &lt;i class=&quot;fab fa-x-twitter&quot;&gt;&lt;/i&gt;
+                &lt;/a&gt;
+                                                &lt;a href=&quot;https://www.instagram.com/rotaract.d9212/&quot; class=&quot;social-link&quot; aria-label=&quot;instagram&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
+                    &lt;i class=&quot;fab fa-instagram&quot;&gt;&lt;/i&gt;
+                &lt;/a&gt;
+                                                &lt;a href=&quot;https://ke.linkedin.com/company/rotaract-district-9212&quot; class=&quot;social-link&quot; aria-label=&quot;linkedin&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
+                    &lt;i class=&quot;fab fa-linkedin-in&quot;&gt;&lt;/i&gt;
+                &lt;/a&gt;
+                                                &lt;a href=&quot;https://www.youtube.com/channel/UCHW_h1MIoPve7e7M5WRK0GA&quot; class=&quot;social-link&quot; aria-label=&quot;youtube&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
+                    &lt;i class=&quot;fab fa-youtube&quot;&gt;&lt;/i&gt;
+                &lt;/a&gt;
+                                                &lt;a href=&quot;https://www.tiktok.com/@rotaract_d9212&quot; class=&quot;social-link&quot; aria-label=&quot;tiktok&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
+                    &lt;i class=&quot;fab fa-tiktok&quot;&gt;&lt;/i&gt;
+                &lt;/a&gt;
+                            &lt;/div&gt;
+                    &lt;/div&gt;
+        &lt;div class=&quot;footer-links&quot;&gt;
+            &lt;h3 class=&quot;links-title&quot;&gt;Quick Links&lt;/h3&gt;
+            &lt;div class=&quot;links-grid&quot;&gt;
+                &lt;a href=&quot;index&quot; class=&quot;footer-link active&quot;&gt;Home&lt;/a&gt;
+                &lt;a href=&quot;about-us&quot; class=&quot;footer-link &quot;&gt;About Us&lt;/a&gt;
+                &lt;a href=&quot;projects&quot; class=&quot;footer-link &quot;&gt;Projects&lt;/a&gt;
+                &lt;a href=&quot;events&quot; class=&quot;footer-link &quot;&gt;Events&lt;/a&gt;
+                &lt;a href=&quot;blogs&quot; class=&quot;footer-link &quot;&gt;Blogs&lt;/a&gt;
+                &lt;a href=&quot;programs&quot; class=&quot;footer-link &quot;&gt;Programs&lt;/a&gt;
+                &lt;a href=&quot;calendar&quot; class=&quot;footer-link &quot;&gt;Calendar&lt;/a&gt;
+                &lt;a href=&quot;resources&quot; class=&quot;footer-link &quot;&gt;Resources&lt;/a&gt;
+                &lt;a href=&quot;gallery&quot; class=&quot;footer-link &quot;&gt;Gallery&lt;/a&gt;
+                &lt;a href=&quot;get-involved&quot; class=&quot;footer-link &quot;&gt;Get Involved&lt;/a&gt;
+                &lt;a href=&quot;contact-us&quot; class=&quot;footer-link &quot;&gt;Contact Us&lt;/a&gt;
+                &lt;a href=&quot;donate&quot; class=&quot;footer-link &quot;&gt;Donate Now&lt;/a&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+
+        &lt;div class=&quot;footer-bottom&quot;&gt;
+            &lt;p class=&quot;copyright&quot;&gt;&amp;copy; 2025 Rotaract District 9212. All Rights Reserved.&lt;/p&gt;
+            &lt;p class=&quot;designer&quot;&gt;Designed with &lt;i class=&quot;fas fa-heart&quot; style=&quot;color: var(--accent);&quot;&gt;&lt;/i&gt; by &lt;a href=&quot;jkwain&quot; target=&quot;_blank&quot; style=&quot;text-decoration: underline;&quot;&gt;Jkwain&lt;/a&gt;&lt;/p&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;button id=&quot;theme-toggle&quot;&gt;
+        &lt;i class=&quot;fas fa-moon&quot;&gt;&lt;/i&gt;
+    &lt;/button&gt;
+&lt;/footer&gt;
+
+&lt;button class=&quot;back-to-top&quot; aria-label=&quot;Back to top&quot;&gt;
+    &lt;i class=&quot;fas fa-arrow-up&quot;&gt;&lt;/i&gt;
+&lt;/button&gt;
+
+&lt;script&gt;
+document.addEventListener(&quot;DOMContentLoaded&quot;, () =&gt; {
+    const path = window.location.pathname;
+
+    if (path.endsWith('/index')) {
+        const cleanPath = path.replace(/\/index$/, '/');
+        const newUrl = cleanPath + window.location.search + window.location.hash;
+        window.history.replaceState({}, '', newUrl);
+    }
+
+    const newsletterForm = document.querySelector('.newsletter-form');
+    if (newsletterForm) {
+        newsletterForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const emailInput = this.querySelector('input[name=&quot;email&quot;]');
+            const nameInput = this.querySelector('input[name=&quot;name&quot;]');
+            const button = this.querySelector('button');
+
+            if (nameInput.disabled) {
+                const email = emailInput.value.trim();
+                if (email === '') {
+                    showNotification('error', 'Missing Email', 'Please enter your email.');
+                    return;
+                }
+                this.dataset.emailValue = email;
+                emailInput.style.display = 'none';
+                nameInput.disabled = false;
+                nameInput.required = true;
+                nameInput.classList.add('fade-in');
+                nameInput.focus();
+                button.textContent = 'Subscribe';
+                return;
+            }
+
+            const name = nameInput.value.trim();
+            if (name === '') {
+                showNotification('error', 'Missing Name', 'Please enter your name.');
+                return;
+            }
+            const action_ = this.dataset.action || 'NEWSLETTER';
+            const formData = new FormData(this);
+            formData.set('email', this.dataset.emailValue);
+            formData.set('name', name);
+            formData.append('form_type', 'NEWSLETTER');
+
+            showCaptchaPrompt((captchaToken) =&gt; {
+                formData.set('captcha_token', captchaToken);
+
+                fetch(`actions/forms.php?action=${encodeURIComponent(action_)}`, {
+                        method: 'POST',
+                        body: formData
+                    })
+                    .then(response =&gt; response.json())
+                    .then(data =&gt; {
+                        if (data.success) {
+                            showNotification('success', 'Thank You', `Thank you for subscribing with ${this.dataset.emailValue}!`);
+                            this.reset();
+
+                            emailInput.style.display = '';
+                            emailInput.value = '';
+                            nameInput.value = '';
+                            nameInput.disabled = true;
+                            nameInput.required = false;
+                            nameInput.classList.remove('fade-in');
+                            this.dataset.emailValue = '';
+                            button.innerHTML = '&lt;i class=&quot;fas fa-envelope&quot;&gt;&lt;/i&gt;';
+                        } else {
+                            showNotification('error', 'Submission Error', data.message || 'An error occurred.');
+                        }
+                    })
+                    .catch(error =&gt; {
+                        console.error('Error:', error);
+                        showNotification('error', 'Submission Error', 'Could not process your request.');
+                    });
+            });
+        });
+    }
+
+    const themeToggle = document.getElementById('theme-toggle');
+    const rootElement = document.documentElement;
+
+    function updateIcon() {
+        if (rootElement.classList.contains('dark-mode')) {
+            themeToggle.innerHTML = '&lt;i class=&quot;fas fa-sun&quot;&gt;&lt;/i&gt;';
+        } else {
+            themeToggle.innerHTML = '&lt;i class=&quot;fas fa-moon&quot;&gt;&lt;/i&gt;';
+        }
+    }
+
+    themeToggle.addEventListener('click', () =&gt; {
+        rootElement.classList.toggle('dark-mode');
+        updateIcon();
+
+        const isDark = rootElement.classList.contains('dark-mode');
+        fetch(`actions/theme.php?action=${encodeURIComponent(isDark ? 'dark' : 'light')}`, {
+                method: 'POST'
+            })
+            .then(response =&gt; response.json())
+        // .then(data =&gt; {
+        //     console.log(&quot;Theme updated:&quot;, data);
+        // })
+        // .catch(error =&gt; {
+        //     console.error(&quot;Error updating theme:&quot;, error);
+        // });
+    });
+});
+
+const backToTop = document.querySelector('.back-to-top');
+
+window.addEventListener('scroll', () =&gt; {
+    if (window.pageYOffset &gt; 300) {
+        backToTop.classList.add('show');
+    } else {
+        backToTop.classList.remove('show');
+    }
+});
+
+backToTop.addEventListener('click', () =&gt; {
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+});
+&lt;/script&gt;
+    &lt;!-- inserts --&gt;
+
+    &lt;script&gt;
+    // Main Hero Slider
+    let heroSlides = [];
+    let heroIndicators = [];
+    let sliderContainer = null;
+    let nextBtn = null;
+    let prevBtn = null;
+    let slideTimer = null;
+    let currentSlide = 0;
+    const slideInterval = 5000;
+
+    function startSlideTimer() {
+        slideTimer = setInterval(nextSlide, slideInterval);
+    }
+
+    function stopSlideTimer() {
+        clearInterval(slideTimer);
+    }
+
+    function closeOpenInfo() {
+        const openInfo = document.querySelector('.slide-info.active');
+        if (openInfo) {
+            openInfo.classList.remove('active');
+        }
+    }
+
+    function showSlide(index) {
+        if (!heroSlides[index] || !heroIndicators[index]) return;
+
+        heroSlides.forEach(slide =&gt; slide.classList.remove('active'));
+        heroIndicators.forEach(indicator =&gt; indicator.classList.remove('active'));
+
+        heroSlides[index].classList.add('active');
+        heroIndicators[index].classList.add('active');
+        currentSlide = index;
+    }
+
+    function nextSlide() {
+        closeOpenInfo();
+        const newIndex = (currentSlide + 1) % heroSlides.length;
+        showSlide(newIndex);
+    }
+
+    function prevSlide() {
+        closeOpenInfo();
+        const newIndex = (currentSlide - 1 + heroSlides.length) % heroSlides.length;
+        showSlide(newIndex);
+    }
+
+    document.addEventListener('DOMContentLoaded', () =&gt; {
+        heroSlides = document.querySelectorAll('.hero-slider .slide');
+        heroIndicators = document.querySelectorAll('.hero-slider .slider-indicators .indicator');
+        sliderContainer = document.querySelector('.hero-slider .slider-container');
+        nextBtn = document.querySelector('.hero-slider .next');
+        prevBtn = document.querySelector('.hero-slider .prev');
+        const infoToggles = document.querySelectorAll('.info-toggle');
+        const closeInfoButtons = document.querySelectorAll('.close-info');
+
+        if (heroSlides.length === 0 || !sliderContainer) return;
+
+        if (nextBtn) nextBtn.addEventListener('click', nextSlide);
+        if (prevBtn) prevBtn.addEventListener('click', prevSlide);
+
+        sliderContainer.addEventListener('mouseenter', stopSlideTimer);
+        sliderContainer.addEventListener('mouseleave', startSlideTimer);
+
+        heroIndicators.forEach((indicator, index) =&gt; {
+            indicator.addEventListener('click', () =&gt; {
+                closeOpenInfo();
+                showSlide(index);
+            });
+        });
+
+        infoToggles.forEach(toggle =&gt; {
+            toggle.addEventListener('click', function(e) {
+                e.stopPropagation();
+                const infoBox = this.nextElementSibling;
+                if (!infoBox) return;
+
+                if (!infoBox.classList.contains('active')) {
+                    stopSlideTimer();
+                    infoBox.classList.add('active');
+                } else {
+                    infoBox.classList.remove('active');
+                    startSlideTimer();
+                }
+            });
+        });
+
+        closeInfoButtons.forEach(button =&gt; {
+            button.addEventListener('click', function() {
+                this.parentElement.classList.remove('active');
+                startSlideTimer();
+            });
+        });
+
+        showSlide(0);
+        startSlideTimer();
+    });
+
+    // Testimonials Slider
+    const testimonials = document.querySelectorAll('.testimonials-slider .testimonial');
+    const testimonialIndicators = document.querySelectorAll('.testimonials-slider .testimonial-indicators .indicator');
+    let currentTestimonial = 0;
+
+    function showTestimonial(index) {
+        testimonials.forEach(testimonial =&gt; testimonial.classList.remove('active'));
+        testimonialIndicators.forEach(indicator =&gt; indicator.classList.remove('active'));
+
+        testimonials[index].classList.add('active');
+        testimonialIndicators[index].classList.add('active');
+        currentTestimonial = index;
+    }
+
+    document.querySelector('.testimonials-slider .next').addEventListener('click', () =&gt; {
+        let newIndex = (currentTestimonial + 1) % testimonials.length;
+        showTestimonial(newIndex);
+    });
+
+    document.querySelector('.testimonials-slider .prev').addEventListener('click', () =&gt; {
+        let newIndex = (currentTestimonial - 1 + testimonials.length) % testimonials.length;
+        showTestimonial(newIndex);
+    });
+
+    testimonialIndicators.forEach((indicator, index) =&gt; {
+        indicator.addEventListener('click', () =&gt; showTestimonial(index));
+    });
+
+    showTestimonial(0);
+
+    const statNumbers = document.querySelectorAll('.stat-number');
+
+    function animateStats() {
+        statNumbers.forEach(stat =&gt; {
+            const target = parseInt(stat.getAttribute('data-count'));
+            const duration = 2000;
+            const step = target / (duration / 16);
+            let current = 0;
+
+            const counter = setInterval(() =&gt; {
+                current += step;
+                if (current &gt;= target) {
+                    clearInterval(counter);
+                    stat.textContent = target.toLocaleString();
+                } else {
+                    stat.textContent = Math.floor(current).toLocaleString();
+                }
+            }, 16);
+        });
+    }
+
+    const statsSection = document.querySelector('.stats-section');
+    const observer = new IntersectionObserver((entries) =&gt; {
+        entries.forEach(entry =&gt; {
+            if (entry.isIntersecting) {
+                animateStats();
+                observer.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.5
+    });
+
+    observer.observe(statsSection);
+
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+            const openInfo = document.querySelector('.slide-info.active');
+            if (openInfo) {
+                openInfo.classList.remove('active');
+                const toggleButton = openInfo.previousElementSibling;
+                toggleButton.focus();
+            }
+        }
+    });
+
+    document.addEventListener('DOMContentLoaded', function() {
+        const messages = document.querySelectorAll('.message');
+        if (!messages.length) return;
+
+        const nextBtn = document.querySelector('.month-arrow.next');
+        const prevBtn = document.querySelector('.month-arrow.prev');
+        const monthDisplay = document.querySelector('.month-display');
+        const portraitMaster = document.querySelector('.portrait-master');
+        const portraitImage = portraitMaster ? portraitMaster.querySelector('.portrait-image') : null;
+        const drrLink = portraitMaster ? portraitMaster.querySelector('.drr-cta') : null;
+        const drrLabelSpan = portraitMaster ? portraitMaster.querySelector('.drr-role-label') : null;
+
+        let currentIndex = 0;
+
+        function updateMessageSlider() {
+            messages.forEach(message =&gt; message.classList.remove('active'));
+
+            const currentMessage = messages[currentIndex];
+            if (currentMessage) {
+                currentMessage.classList.add('active');
+                monthDisplay.textContent = currentMessage.dataset.display || '';
+                nextBtn.disabled = currentIndex === 0;
+                prevBtn.disabled = currentIndex === messages.length - 1;
+
+                const drrImage = currentMessage.dataset.drrImage;
+                const drrName = currentMessage.dataset.drrName;
+                const drrCode = currentMessage.dataset.drrCode;
+                const drrRole = currentMessage.dataset.drrRole;
+
+                if (portraitImage &amp;&amp; drrImage) {
+                    portraitImage.src = drrImage;
+                }
+                if (portraitImage &amp;&amp; drrName) {
+                    portraitImage.alt = `${drrName} Portrait`;
+                }
+                if (drrLink &amp;&amp; drrCode) {
+                    drrLink.href = `drr?year=${encodeURIComponent(drrCode)}`;
+                }
+                if (drrLabelSpan &amp;&amp; drrRole) {
+                    drrLabelSpan.textContent = `Meet the ${drrRole}`;
+                }
+            }
+        }
+
+        prevBtn.addEventListener('click', function() {
+            if (currentIndex &lt; messages.length - 1) {
+                currentIndex++;
+                updateMessageSlider();
+            }
+        });
+
+        nextBtn.addEventListener('click', function() {
+            if (currentIndex &gt; 0) {
+                currentIndex--;
+                updateMessageSlider();
+            }
+        });
+
+        if (portraitMaster) {
+            portraitMaster.addEventListener('mouseenter', function() {
+                this.style.transform = 'perspective(1000px) rotateY(-5deg)';
+            });
+            portraitMaster.addEventListener('mouseleave', function() {
+                this.style.transform = 'perspective(1000px) rotateY(0deg)';
+            });
+        }
+
+        updateMessageSlider();
+    });
+    &lt;/script&gt;
+
+    &lt;style&gt;
+    /* Home Slider */
+    .hero-slider {
+        position: relative;
+        height: calc(100vh - 84px);
+        width: 100%;
+        overflow: hidden;
+        margin-top: 80px;
+    }
+
+    .slider-container {
+        height: 100%;
+        position: relative;
+    }
+
+    .slide {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        opacity: 0;
+        display: none;
+        transition: opacity var(--transition-slow);
+        align-items: center;
+        justify-content: center;
+        color: var(--true-white);
+        text-align: center;
+        padding: var(--space-xl);
+    }
+
+    .slide.active {
+        opacity: 1;
+        z-index: 1;
+        display: flex;
+    }
+
+    .slide-content {
+        max-width: 95%;
+        transform: translateY(20px);
+        transition: transform var(--transition-slow);
+    }
+
+    .slide.active .slide-content {
+        transform: translateY(0);
+    }
+
+    .slide h1,
+    .slide h2 {
+        color: var(--true-white);
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+        margin-bottom: var(--space-md);
+    }
+
+    .slide p {
+        color: var(--true-white);
+    }
+
+    .hero-cta {
+        display: flex;
+        justify-content: center;
+        gap: var(--space-md);
+        margin-top: var(--space-lg);
+    }
+
+    .slider-control {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 50px;
+        height: 50px;
+        background-color: rgba(255, 255, 255, 0.2) !important;
+        border: none;
+        border-radius: var(--radius-round);
+        color: var(--white);
+        font-size: 1.2rem;
+        cursor: pointer;
+        z-index: 10;
+        transition: all var(--transition-medium);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .slider-control:hover {
+        color: var(--primary);
+        background-color: var(--primary-extra-light) !important;
+    }
+
+    .slider-control.prev {
+        left: var(--space-md);
+    }
+
+    .slider-control.next {
+        right: var(--space-md);
+    }
+
+    .slider-indicators {
+        position: absolute;
+        bottom: var(--space-lg);
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        gap: var(--space-sm);
+        z-index: 10;
+    }
+
+    .slider-indicators .indicator {
+        width: 12px;
+        height: 12px;
+        border-radius: var(--radius-round);
+        background-color: rgba(255, 255, 255, 0.5);
+        border: none;
+        cursor: pointer;
+        transition: all var(--transition-medium);
+        padding: 0;
+    }
+
+    .slider-indicators .indicator.active {
+        background-color: var(--accent) !important;
+        background: var(--accent) !important;
+        transform: scale(1.2);
+    }
+
+    .info-toggle {
+        position: absolute;
+        bottom: var(--space-lg);
+        right: var(--space-lg);
+        width: 40px;
+        height: 40px;
+        background-color: var(--primary);
+        border: none;
+        border-radius: var(--radius-round);
+        color: var(--white);
+        font-size: 1.2rem;
+        cursor: pointer;
+        z-index: 10;
+        transition: all var(--transition-medium);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: var(--shadow-md);
+    }
+
+    .info-toggle:hover {
+        background-color: var(--primary-dark);
+        transform: scale(1.1);
+    }
+
+    .slide-info p {
+        margin: 0;
+    }
+
+    .slide-info {
+        position: absolute;
+        bottom: calc(var(--space-lg) + 50px);
+        right: var(--space-lg);
+        max-width: 300px;
+        background-color: rgba(0, 0, 0, 0.8);
+        padding: var(--space-lg) var(--space-lg);
+        border-radius: var(--radius-md);
+        color: var(--white);
+        opacity: 0;
+        display: none;
+        visibility: hidden;
+        transform: translateY(10px);
+        transition: all var(--transition-medium);
+        z-index: 10;
+    }
+
+    .slide-info.active {
+        opacity: 1;
+        display: block;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    .close-info {
+        padding: 0;
+        position: absolute;
+        top: var(--space-xs);
+        right: var(--space-sm);
+        background: none;
+        border: none;
+        color: var(--white);
+        cursor: pointer;
+        font-size: 1rem;
+    }
+
+    .about-section {
+        background-color: var(--white);
+    }
+
+    .about-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-xl);
+        align-items: center;
+    }
+
+    .about-image {
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+        box-shadow: var(--shadow-lg);
+    }
+
+    .about-image img {
+        width: 100%;
+        height: auto;
+        transition: transform var(--transition-medium);
+    }
+
+    .about-image:hover img {
+        transform: scale(1.05);
+    }
+
+    .about-cta {
+        margin-top: var(--space-md);
+    }
+
+    /* Stats Section Styles */
+    .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: var(--space-md);
+        text-align: center;
+    }
+
+    .stat-item {
+        padding: var(--space-lg);
+        background-color: rgba(255, 255, 255, 0.1);
+        border-radius: var(--radius-md);
+    }
+
+    .stat-number {
+        font-size: var(--h1);
+        font-weight: 700;
+        margin-bottom: var(--space-xs);
+        color: var(--white);
+    }
+
+    .stat-label {
+        font-size: var(--h6);
+        opacity: 0.9;
+    }
+
+    /* Testimonials Section Styles */
+    .testimonials-section {
+        background-color: var(--primary-extra-light);
+    }
+
+    .testimonials-slider {
+        position: relative;
+        max-width: 800px;
+        margin: 0 auto;
+    }
+
+    .testimonial {
+        display: none;
+        background-color: var(--white);
+        border-radius: var(--radius-lg);
+        padding: var(--space-xl);
+        box-shadow: var(--shadow-md);
+    }
+
+    .testimonial.active {
+        display: block;
+    }
+
+    .testimonial-content {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        text-align: center;
+        position: relative;
+        flex-direction: column;
+    }
+
+    blockquote {
+        padding: 0 1.5rem;
+    }
+
+    .quote-start,
+    .quote-end {
+        font-size: 1.2em;
+        font-weight: bold;
+        color: var(--primary-color);
+        display: inline-block;
+    }
+
+    .quote-start {
+        margin-right: 5px;
+    }
+
+    .quote-end {
+        margin-left: 5px;
+    }
+
+    .dotted-line {
+        width: 50px;
+        height: 1px;
+        border-top: 1px dotted var(--primary-light);
+        margin-bottom: var(--space-sm);
+    }
+
+    .testimonial-author {
+        display: flex;
+        align-items: center;
+    }
+
+    .author-t-info {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .author-t-image {
+        width: 60px;
+        height: 60px;
+        border-radius: var(--radius-round);
+        margin-right: var(--space-sm);
+        object-fit: cover;
+        box-shadow: var(--shadow-sm);
+        margin-bottom: var(--space-md);
+    }
+
+    .author-t-name {
+        font-weight: 500;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        max-width: 100px;
+        margin-bottom: var(--space-md);
+    }
+
+    .author-t-title {
+        color: var(--medium-gray);
+    }
+
+    .testimonial-control {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 40px;
+        height: 40px;
+        background-color: var(--white);
+        border: none;
+        border-radius: var(--radius-round);
+        color: var(--primary);
+        font-size: 1rem;
+        cursor: pointer;
+        z-index: 10;
+        transition: all var(--transition-medium);
+        box-shadow: var(--shadow-sm);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .testimonial-control:hover {
+        background-color: var(--primary);
+        color: var(--white);
+    }
+
+    .testimonial-control.prev {
+        left: -60px;
+    }
+
+    .testimonial-control.next {
+        right: -60px;
+    }
+
+    .testimonial-indicators {
+        display: flex;
+        justify-content: center;
+        gap: var(--space-sm);
+        margin-top: var(--space-lg);
+    }
+
+    .testimonial-indicators .indicator {
+        width: 10px;
+        height: 10px;
+        border-radius: var(--radius-round);
+        background-color: var(--primary-light);
+        border: none;
+        cursor: pointer;
+        transition: all var(--transition-medium);
+        padding: 0;
+    }
+
+    .testimonial-indicators .indicator.active {
+        background-color: var(--primary-dark) !important;
+        transform: scale(1.2);
+    }
+
+    @media (max-width: 968px) {
+        .testimonial-control.prev {
+            left: 20px;
+        }
+
+        .testimonial-control.next {
+            right: 20px;
+        }
+    }
+
+    /* Events Section Styles */
+    .events-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--space-md);
+    }
+
+    .event-card {
+        background-color: var(--white);
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+        box-shadow: var(--shadow-md);
+        transition: transform var(--transition-medium), box-shadow var(--transition-medium);
+    }
+
+    .event-card:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-lg);
+    }
+
+    .event-image {
+        position: relative;
+        height: 200px;
+        overflow: hidden;
+    }
+
+    .event-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform var(--transition-medium);
+    }
+
+    .event-card:hover .event-image img {
+        transform: scale(1.05);
+    }
+
+    .event-date {
+        position: absolute;
+        top: var(--space-sm);
+        right: var(--space-sm);
+        background-color: var(--primary);
+        color: var(--white);
+        padding: var(--space-xs);
+        border-radius: var(--radius-md);
+        text-align: center;
+        width: 60px;
+    }
+
+    .date-day {
+        display: block;
+        font-size: var(--h4);
+        font-weight: 700;
+        line-height: 1;
+    }
+
+    .date-month {
+        display: block;
+        font-size: var(--text-sm);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .event-content {
+        padding: var(--space-md);
+    }
+
+    .event-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--space-sm);
+        margin-bottom: var(--space-sm);
+        font-size: var(--text-sm);
+        color: var(--medium-gray);
+    }
+
+    .event-meta i {
+        margin-right: var(--space-xxs);
+        color: var(--primary);
+    }
+
+    .button-small {
+        padding: var(--space-xxs) var(--space-xs);
+        font-size: var(--text-sm);
+    }
+
+    .section-cta {
+        margin-top: var(--space-lg);
+    }
+
+    /* Projects Section Styles */
+    .projects-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--space-md);
+    }
+
+    .project-card {
+        background-color: var(--white);
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+        box-shadow: var(--shadow-md);
+        transition: transform var(--transition-medium), box-shadow var(--transition-medium);
+    }
+
+    .project-card:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-lg);
+    }
+
+    .project-image {
+        height: 200px;
+        overflow: hidden;
+    }
+
+    .project-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform var(--transition-medium);
+    }
+
+    .project-card:hover .project-image img {
+        transform: scale(1.05);
+    }
+
+    .project-content {
+        padding: var(--space-md);
+    }
+
+    .project-stats {
+        display: flex;
+        justify-content: space-between;
+        margin: var(--space-md) 0;
+    }
+
+    .project-stats .stat {
+        text-align: center;
+    }
+
+    .project-stats .stat-number {
+        font-size: var(--h4);
+        font-weight: 700;
+        color: var(--primary);
+    }
+
+    .project-stats .stat-label {
+        font-size: var(--text-sm);
+        color: var(--medium-gray);
+    }
+
+    /* Join Section Styles */
+    .join-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-xl);
+        align-items: center;
+    }
+
+    .join-image {
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+        box-shadow: var(--shadow-lg);
+    }
+
+    .join-image img {
+        width: 100%;
+        height: auto;
+        transition: transform var(--transition-medium);
+    }
+
+    .join-image:hover img {
+        transform: scale(1.05);
+    }
+
+    .join-cta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--space-md);
+        margin-top: var(--space-lg);
+    }
+
+    .read-more {
+        display: inline-flex;
+        align-items: center;
+        color: var(--primary);
+        font-weight: 500;
+        margin-top: var(--space-sm);
+    }
+
+    .read-more i {
+        margin-left: var(--space-xxs);
+        transition: transform var(--transition-fast);
+    }
+
+    .read-more:hover i {
+        transform: translateX(3px);
+    }
+
+    /* Responsive Styles */
+    @media (max-width: 1024px) {
+
+        .about-grid,
+        .join-grid {
+            grid-template-columns: 1fr;
+            gap: var(--space-lg);
+        }
+
+        .about-image,
+        .join-image {
+            order: -1;
+        }
+
+        .events-grid,
+        .projects-grid,
+        .blog-x-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (max-width: 968px) {
+        .stats-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (max-width: 576px) {
+        .hero-slider {
+            height: 80vh;
+        }
+
+        .slide-content {
+            padding: var(--space-md);
+        }
+
+        .hero-cta {
+            flex-direction: column;
+            gap: var(--space-sm);
+        }
+
+        .events-grid,
+        .projects-grid,
+        .blog-x-grid,
+        .stats-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .mini-slide {
+        margin-top: 0 !important;
+    }
+    &lt;/style&gt;
+
+    &lt;div class=&quot;masterbox-overlay&quot; id=&quot;registrationModal&quot;&gt;
+    &lt;div class=&quot;masterbox-container&quot;&gt;
+        &lt;div class=&quot;masterbox-header&quot;&gt;
+            &lt;h2 class=&quot;masterbox-title&quot; id=&quot;modalTitle&quot;&gt;&lt;/h2&gt;
+            &lt;button class=&quot;masterbox-close&quot; id=&quot;closeModalBtn&quot;&gt;
+                &lt;i class=&quot;fas fa-times&quot;&gt;&lt;/i&gt;
+            &lt;/button&gt;
+        &lt;/div&gt;
+
+        &lt;div class=&quot;masterbox-content&quot;&gt;
+            &lt;div class=&quot;activity-masterbox-header&quot;&gt;
+                &lt;img src=&quot;&quot; alt=&quot;Event Image&quot; class=&quot;activity-masterbox-image&quot; id=&quot;activityImage&quot;&gt;
+                &lt;div class=&quot;activity-masterbox-info&quot;&gt;
+                    &lt;h1 class=&quot;activity-masterbox-title&quot; id=&quot;activityTitle&quot;&gt;&lt;/h1&gt;
+                    &lt;div class=&quot;activity-masterbox-meta&quot;&gt;
+                        &lt;div class=&quot;meta-masterbox-item&quot;&gt;
+                            &lt;i class=&quot;fas fa-calendar-day&quot;&gt;&lt;/i&gt;
+                            &lt;span id=&quot;activityDate&quot;&gt;&lt;/span&gt;
+                        &lt;/div&gt;
+                        &lt;div class=&quot;meta-masterbox-item&quot;&gt;
+                            &lt;i class=&quot;fas fa-clock&quot;&gt;&lt;/i&gt;
+                            &lt;span id=&quot;activityTime&quot;&gt;&lt;/span&gt;
+                        &lt;/div&gt;
+                        &lt;div class=&quot;meta-masterbox-item&quot;&gt;
+                            &lt;i class=&quot;fas fa-map-marker-alt&quot;&gt;&lt;/i&gt;
+                            &lt;span id=&quot;activityLocation&quot;&gt;&lt;/span&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                    &lt;p class=&quot;activity-masterbox-description&quot; id=&quot;activityDescription&quot;&gt;&lt;/p&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+
+            &lt;div class=&quot;success-masterbox-message&quot; id=&quot;successMessage&quot;&gt;
+                &lt;div class=&quot;success-masterbox-icon&quot;&gt;
+                    &lt;i class=&quot;fas fa-check-circle&quot;&gt;&lt;/i&gt;
+                &lt;/div&gt;
+                &lt;h3&gt;Registration Successful!&lt;/h3&gt;
+                &lt;p id=&quot;successText&quot;&gt;&lt;/p&gt;
+            &lt;/div&gt;
+
+            &lt;form id=&quot;registrationForm&quot;&gt;
+                &lt;div class=&quot;content-masterbox-section&quot; id=&quot;dynamicFormFields&quot;&gt;
+                &lt;/div&gt;
+
+                &lt;div class=&quot;submit-masterbox-section&quot;&gt;
+                    &lt;button type=&quot;submit&quot; class=&quot;submit-masterbox-button&quot; id=&quot;submitButton&quot;&gt;
+                        &lt;span id=&quot;submitMasterBoxText&quot;&gt;&lt;/span&gt;
+                        &lt;i class=&quot;fas fa-spinner fa-spin&quot; id=&quot;submitSpinner&quot; style=&quot;display: none; margin-left: 8px;&quot;&gt;&lt;/i&gt;
+                    &lt;/button&gt;
+                &lt;/div&gt;
+            &lt;/form&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+const projects = [{&quot;unique_id&quot;:715785883,&quot;class&quot;:&quot;PROJECT&quot;,&quot;title&quot;:&quot;REI Bukedea – Uganda 2025&quot;,&quot;category&quot;:&quot;675923613&quot;,&quot;sub_category&quot;:&quot;Environment&quot;,&quot;project_status&quot;:&quot;ONGOING&quot;,&quot;timestamp_start&quot;:&quot;2025-10-03 05:00:00&quot;,&quot;timestamp_finish&quot;:&quot;2025-10-05 13:00:00&quot;,&quot;location&quot;:&quot;Bukedea, Uganda&quot;,&quot;image&quot;:&quot;assets/images/events/rei-uganda-2025-1.jpg&quot;,&quot;excerpt&quot;:&quot;Join the Rotaract Earth Initiative in Bukedea, Uganda – a gathering for climate-conscious youth.&quot;,&quot;organizer&quot;:&quot;Rotaract Earth Initiative&quot;,&quot;organizer_type&quot;:&quot;ROTARACT&quot;,&quot;organizer_logo&quot;:&quot;assets/images/logo/rct.png&quot;,&quot;cta_status&quot;:&quot;TRUE&quot;,&quot;cta&quot;:&quot;LINK&quot;,&quot;cta_text&quot;:&quot;Register &amp; Pay&quot;,&quot;cta_link&quot;:&quot;https://forms.gle/c6rRT8bjJurKLhVQ7&quot;,&quot;map_link&quot;:null,&quot;fee_note&quot;:&quot;Instalments allowed: 80k + 100k UGX&quot;}];
+const events = [{&quot;unique_id&quot;:519213666,&quot;class&quot;:&quot;EVENT&quot;,&quot;title&quot;:&quot;DCA Naivasha 2026 – One Last Dance&quot;,&quot;category&quot;:&quot;633368373&quot;,&quot;sub_category&quot;:&quot;District Conference&quot;,&quot;timestamp_start&quot;:&quot;2026-05-21 06:00:00&quot;,&quot;timestamp_finish&quot;:&quot;2026-05-24 14:00:00&quot;,&quot;location&quot;:&quot;Naivasha&quot;,&quot;image&quot;:&quot;assets/images/events/dca-2026-1.png&quot;,&quot;excerpt&quot;:&quot;One Last Dance – The final DCA for District 9212 as we transition to new districts. A celebration of our legacy, unity, and future!&quot;,&quot;organizer&quot;:&quot;Rotary District 9212&quot;,&quot;organizer_type&quot;:&quot;ROTARY&quot;,&quot;organizer_logo&quot;:&quot;assets/images/logo/rty.png&quot;,&quot;cta_status&quot;:&quot;TRUE&quot;,&quot;cta&quot;:&quot;LINK&quot;,&quot;cta_text&quot;:&quot;Register Now&quot;,&quot;cta_link&quot;:&quot;https://rotary9212.org/page/dca-2026-registration&quot;,&quot;map_link&quot;:null,&quot;highlight&quot;:&quot;Final DCA before transition to D9215 &amp; D9216&quot;,&quot;attendees&quot;:0,&quot;capacity&quot;:1000},{&quot;unique_id&quot;:640309928,&quot;class&quot;:&quot;EVENT&quot;,&quot;title&quot;:&quot;Rotaract Africa Summit 2025 – Benin&quot;,&quot;category&quot;:&quot;633368373&quot;,&quot;sub_category&quot;:&quot;Summit&quot;,&quot;timestamp_start&quot;:&quot;2025-11-14 07:00:00&quot;,&quot;timestamp_finish&quot;:&quot;2025-11-17 15:00:00&quot;,&quot;location&quot;:&quot;Cotonou, Benin&quot;,&quot;image&quot;:&quot;assets/images/events/ras-2025-1.png&quot;,&quot;excerpt&quot;:&quot;RAS 2025 heads to Benin! Congratulations to the next hosts of the unforgettable Rotaract Africa Summit experience.&quot;,&quot;organizer&quot;:&quot;Rotaract Africa&quot;,&quot;organizer_type&quot;:&quot;ROTARACT&quot;,&quot;organizer_logo&quot;:&quot;assets/images/logo/rct.png&quot;,&quot;cta_status&quot;:&quot;FALSE&quot;,&quot;cta&quot;:&quot;LINK&quot;,&quot;cta_text&quot;:null,&quot;cta_link&quot;:null,&quot;map_link&quot;:null,&quot;tag&quot;:&quot;RAS2025&quot;,&quot;next_host&quot;:&quot;Benin&quot;,&quot;attendees&quot;:0,&quot;capacity&quot;:1000},{&quot;unique_id&quot;:816785883,&quot;class&quot;:&quot;EVENT&quot;,&quot;title&quot;:&quot;RYLA FLEX 2025 – Sagana&quot;,&quot;category&quot;:&quot;633368373&quot;,&quot;sub_category&quot;:&quot;Youth Leadership&quot;,&quot;timestamp_start&quot;:&quot;2025-11-06 06:00:00&quot;,&quot;timestamp_finish&quot;:&quot;2025-11-09 14:00:00&quot;,&quot;location&quot;:&quot;Sagana, Kenya&quot;,&quot;image&quot;:&quot;assets/images/events/ryla-2025-1.jpeg&quot;,&quot;excerpt&quot;:&quot;Financial Literacy for Everyday Excellence. Join us in Sagana for RYLA FLEX 2025 as we master finance, leadership, and balance.&quot;,&quot;organizer&quot;:&quot;RYLA Kenya&quot;,&quot;organizer_type&quot;:&quot;ROTARACT&quot;,&quot;organizer_logo&quot;:&quot;assets/images/logo/rct.png&quot;,&quot;cta_status&quot;:&quot;TRUE&quot;,&quot;cta&quot;:&quot;LINK&quot;,&quot;cta_text&quot;:&quot;Register Now&quot;,&quot;cta_link&quot;:&quot;https://rylakenya.org&quot;,&quot;map_link&quot;:null,&quot;pillars&quot;:[&quot;Personal Finances&quot;,&quot;Financial Leadership&quot;,&quot;Balance &amp; Purpose&quot;],&quot;attendees&quot;:102,&quot;capacity&quot;:300},{&quot;unique_id&quot;:100377373,&quot;class&quot;:&quot;EVENT&quot;,&quot;title&quot;:&quot;Catalyst Gala&quot;,&quot;category&quot;:&quot;633368373&quot;,&quot;sub_category&quot;:&quot;Gala Dinner&quot;,&quot;timestamp_start&quot;:&quot;2025-05-21 21:00:00&quot;,&quot;timestamp_finish&quot;:&quot;2025-05-21 21:00:00&quot;,&quot;location&quot;:&quot;Monarch Hotel, Kilimani&quot;,&quot;image&quot;:&quot;assets/images/events/catalyst-gala.jpg&quot;,&quot;excerpt&quot;:&quot;Join us for an elegant evening of awards, impact, and artistry. City Lights, Big Dreams – Where Art Meets Impact.&quot;,&quot;organizer&quot;:&quot;Rotaract District 9212&quot;,&quot;organizer_type&quot;:&quot;ROTARACT&quot;,&quot;organizer_logo&quot;:&quot;assets/images/logo/rct.png&quot;,&quot;cta_status&quot;:&quot;TRUE&quot;,&quot;cta&quot;:&quot;FORM&quot;,&quot;cta_text&quot;:&quot;Register&quot;,&quot;cta_link&quot;:&quot;https://bit.ly/CatalystGalaDinner&quot;,&quot;map_link&quot;:&quot;https://maps.google.com&quot;,&quot;attendees&quot;:89,&quot;capacity&quot;:100}];
+
+let sliderIndexes = {
+    events: 0,
+    projects: 0
+};
+
+document.addEventListener('DOMContentLoaded', () =&gt; {
+    setupSlider('events', events);
+    setupSlider('projects', projects);
+});
+
+function setupSlider(type, dataArray) {
+    const cardId = `slider-card-${type}`;
+    const sliderCard = document.getElementById(cardId);
+    const prevBtn = document.querySelector(`.slider-prev[data-slider=&quot;${type}&quot;]`);
+    const nextBtn = document.querySelector(`.slider-next[data-slider=&quot;${type}&quot;]`);
+
+    if (!sliderCard || !dataArray || !dataArray.length) return;
+
+    renderSliderCard(type, dataArray, sliderIndexes[type]);
+
+    prevBtn.addEventListener('click', () =&gt; {
+        sliderIndexes[type] = (sliderIndexes[type] - 1 + dataArray.length) % dataArray.length;
+        animateSliderTransition(type, sliderCard, dataArray);
+    });
+
+    nextBtn.addEventListener('click', () =&gt; {
+        sliderIndexes[type] = (sliderIndexes[type] + 1) % dataArray.length;
+        animateSliderTransition(type, sliderCard, dataArray);
+    });
+}
+
+function animateSliderTransition(type, sliderCard, dataArray) {
+    sliderCard.style.transition = 'transform 0.3s ease, opacity 0.3s ease';
+    sliderCard.style.transform = 'translateX(-100%)';
+    sliderCard.style.opacity = '0';
+
+    setTimeout(() =&gt; {
+        renderSliderCard(type, dataArray, sliderIndexes[type]);
+        sliderCard.style.transition = 'none';
+        sliderCard.style.transform = 'translateX(100%)';
+        sliderCard.style.opacity = '0';
+        sliderCard.getBoundingClientRect();
+        sliderCard.style.transition = 'transform 0.6s ease, opacity 0.6s ease';
+        sliderCard.style.transform = 'translateX(0)';
+        sliderCard.style.opacity = '1';
+    }, 300);
+}
+
+function renderSliderCard(type, dataArray, index) {
+    const sliderCard = document.getElementById(`slider-card-${type}`);
+    if (!sliderCard || !dataArray[index]) return;
+
+    const cardHTML = createActivityCardHTML(dataArray[index], true);
+    sliderCard.innerHTML = cardHTML;
+    initMiniSlider(sliderCard);
+}
+
+
+function createActivityCardHTML(activity, isSlider) {
+    if (!activity || typeof activity !== 'object') return '';
+
+    const isEvent = activity.class === &quot;EVENT&quot;;
+
+    let eventStart = activity.timestamp_start ? new Date(activity.timestamp_start) : null;
+    let eventFinish = activity.timestamp_finish ? new Date(activity.timestamp_finish) : null;
+    if (eventStart) {
+        if (!eventFinish || eventFinish &lt; eventStart) {
+            eventFinish = new Date(eventStart.getTime() + 3 * 60 * 60 * 1000);
+        }
+    }
+
+    const now = new Date();
+    let dynamicStatus = '';
+    if (isEvent &amp;&amp; eventStart) {
+        if (now &gt; eventFinish) dynamicStatus = 'past';
+        else if (now &lt; eventStart) dynamicStatus = 'upcoming';
+        else dynamicStatus = 'ongoing';
+    } else if (!isEvent &amp;&amp; activity.project_status) {
+        dynamicStatus = activity.project_status.toLowerCase();
+    } else {
+        dynamicStatus = 'unknown';
+    }
+
+    let badgeClass = '';
+    if (dynamicStatus === 'past' || dynamicStatus === 'completed') badgeClass = 'past';
+    else if (dynamicStatus === 'ongoing') badgeClass = 'ongoing';
+    else if (dynamicStatus === 'upcoming') badgeClass = 'upcoming';
+    else if (dynamicStatus === 'on_hold') badgeClass = 'on-hold';
+    else if (dynamicStatus === 'unknown') badgeClass = 'unknown';
+
+    let primaryCTA = '';
+
+    if (isEvent &amp;&amp; dynamicStatus === 'past') {
+        primaryCTA = `&lt;div class=&quot;cta-button disabled end-cta&quot;&gt;Event has ended&lt;/div&gt;`;
+    } else if (!isEvent &amp;&amp; dynamicStatus !== 'ongoing') {
+        const label = dynamicStatus.replace(/_/g, ' ').replace(/\b\w/g, c =&gt; c.toUpperCase());
+        primaryCTA = `&lt;div class=&quot;cta-button disabled end-cta&quot;&gt;${label || 'Project Ended'}&lt;/div&gt;`;
+    } else if (activity.cta_status === &quot;TRUE&quot;) {
+        if (activity.cta === &quot;LINK&quot;) {
+            primaryCTA = `
+                &lt;a href=&quot;${activity.cta_link}&quot; ${activity.cta_link.startsWith('http') ? 'target=&quot;_blank&quot;' : ''} class=&quot;cta-button&quot;&gt;
+                    ${activity.cta_text}
+                &lt;/a&gt;
+            `;
+        } else {
+            primaryCTA = `
+                &lt;button class=&quot;cta-button form-trigger&quot; data-activity-id=&quot;${activity.unique_id}&quot; onclick=&quot;openActivityModal(${activity.unique_id})&quot;&gt;
+                    ${activity.cta_text}
+                &lt;/button&gt;
+            `;
+        }
+    } else {
+        primaryCTA = `
+            &lt;button class=&quot;cta-button share-button&quot; onclick='handleShareActivity(${JSON.stringify(activity).replace(/&quot;/g, '&amp;quot;')})'&gt;
+                Share ${isEvent ? 'Event' : 'Project'}
+            &lt;/button&gt;
+        `;
+    }
+
+    let calendarButtonHTML = '';
+    if (isEvent &amp;&amp; (dynamicStatus === 'upcoming' || dynamicStatus === 'ongoing')) {
+        const startLocal = toCalendarString(eventStart);
+        const endLocal = toCalendarString(eventFinish);
+
+        const titleEncoded = encodeURIComponent(activity.title);
+        const descriptionEncoded = encodeURIComponent(activity.excerpt);
+        const locationEncoded = encodeURIComponent(activity.location || '');
+
+        const googleUrl = generateGoogleURL(titleEncoded, startLocal, endLocal, descriptionEncoded, locationEncoded);
+        const yahooUrl = generateYahooURL(titleEncoded, startLocal, endLocal, descriptionEncoded, locationEncoded);
+        const outlookUrl = generateOutlookURL(startLocal, endLocal, titleEncoded, descriptionEncoded, locationEncoded);
+        const icsUrl = &quot;data:text/calendar;charset=utf8,&quot; + encodeURIComponent(generateIcsCalendar(titleEncoded, startLocal, endLocal, descriptionEncoded, locationEncoded));
+
+        const calendarId = `calendar-btn-${activity.unique_id}-${Date.now()}-${Math.floor(Math.random() * 10000)}`;
+
+        calendarButtonHTML = `
+            &lt;div class=&quot;calendar-btn-wrap&quot; id=&quot;${calendarId}&quot;&gt;
+                &lt;button class=&quot;calendar-button&quot; onclick=&quot;toggleCalendarDropup('${calendarId}')&quot;&gt;
+                    &lt;i class=&quot;fas fa-calendar-alt&quot;&gt;&lt;/i&gt;
+                &lt;/button&gt;
+                &lt;div class=&quot;calendar-dropup&quot;&gt;
+                    &lt;a href=&quot;${googleUrl}&quot; target=&quot;_blank&quot; class=&quot;calendar-option google&quot;&gt;&lt;i class=&quot;fab fa-google&quot;&gt;&lt;/i&gt;&lt;/a&gt;
+                    &lt;a href=&quot;${yahooUrl}&quot; target=&quot;_blank&quot; class=&quot;calendar-option yahoo&quot;&gt;&lt;i class=&quot;fab fa-yahoo&quot;&gt;&lt;/i&gt;&lt;/a&gt;
+                    &lt;a href=&quot;${outlookUrl}&quot; target=&quot;_blank&quot; class=&quot;calendar-option outlook&quot;&gt;&lt;i class=&quot;fab fa-microsoft&quot;&gt;&lt;/i&gt;&lt;/a&gt;
+                    &lt;a href=&quot;${icsUrl}&quot; download=&quot;event.ics&quot; class=&quot;calendar-option ics&quot;&gt;&lt;i class=&quot;fas fa-file-alt&quot;&gt;&lt;/i&gt;&lt;/a&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        `;
+    }
+
+    const actionButtonsHTML = `
+        &lt;div class=&quot;action-buttons ${calendarButtonHTML ? 'has-calendar' : 'no-calendar'}&quot;&gt;
+            &lt;div class=&quot;cta-wrap&quot;&gt;
+                ${primaryCTA}
+            &lt;/div&gt;
+            ${calendarButtonHTML ? `&lt;div class=&quot;calendar-wrap&quot;&gt;${calendarButtonHTML}&lt;/div&gt;` : ''}
+        &lt;/div&gt;
+    `;
+
+    const miniSliderItems = createMiniSliderItems(activity);
+
+    return `
+        &lt;div class=&quot;activity-card-inner&quot;&gt;
+            &lt;div class=&quot;activity-media&quot;&gt;
+                &lt;a href=&quot;${activity.image}&quot; data-fancybox=&quot;gallery-${activity.unique_id}&quot; data-caption=&quot;${activity.title}&quot;&gt;
+                    &lt;div class=&quot;image-container&quot;&gt;
+                        &lt;div class=&quot;image-wrapper&quot;&gt;
+                            &lt;img src=&quot;${activity.image}&quot; alt=&quot;${activity.title}&quot; class=&quot;activity-image&quot; loading=&quot;lazy&quot;&gt;
+                            &lt;div class=&quot;image-blur&quot; style=&quot;background-image: url('${activity.image}')&quot;&gt;&lt;/div&gt;
+                        &lt;/div&gt;
+                        &lt;div class=&quot;image-overlay&quot;&gt;&lt;/div&gt;
+                        &lt;div class=&quot;info-badge ${badgeClass}&quot;&gt;
+                            ${activity.sub_category} • ${isEvent ? 'Event' : 'Project'}
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                &lt;/a&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;activity-content&quot;&gt;
+                &lt;div class=&quot;content-top&quot;&gt;
+                    &lt;div class=&quot;activity-organizer&quot;&gt;
+                        &lt;div class=&quot;organizer-avatar&quot;&gt;
+                            &lt;img src=&quot;${activity.organizer_logo}&quot; alt=&quot;${activity.organizer}&quot; loading=&quot;lazy&quot;&gt;
+                        &lt;/div&gt;
+                        &lt;span class=&quot;organizer-name&quot;&gt;${activity.organizer}&lt;/span&gt;
+                    &lt;/div&gt;
+                    &lt;h3 class=&quot;activity-title&quot;&gt;${activity.title}&lt;/h3&gt;
+                &lt;/div&gt;
+                &lt;div class=&quot;content-middle&quot;&gt;
+                    &lt;div class=&quot;mini-slider-bar-container&quot;&gt;
+                        &lt;button class=&quot;mini-slider-prev&quot; aria-label=&quot;Previous info&quot;&gt;
+                            &lt;i class=&quot;fas fa-chevron-left&quot;&gt;&lt;/i&gt;
+                        &lt;/button&gt;
+                        &lt;div class=&quot;slider-indicator&quot;&gt;
+                            &lt;div class=&quot;indicator-line&quot;&gt;&lt;/div&gt;
+                        &lt;/div&gt;
+                        &lt;button class=&quot;mini-slider-next&quot; aria-label=&quot;Next info&quot;&gt;
+                            &lt;i class=&quot;fas fa-chevron-right&quot;&gt;&lt;/i&gt;
+                        &lt;/button&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;mini-slider-container&quot;&gt;
+                        &lt;div class=&quot;mini-slider&quot;&gt;
+                            &lt;div class=&quot;mini-slider-track&quot;&gt;
+                                ${miniSliderItems}
+                            &lt;/div&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class=&quot;content-bottom&quot;&gt;
+                    ${actionButtonsHTML}
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    `;
+}
+
+function handleShareActivity(activity) {
+    const dateRange = formatReadableDateRange(activity.timestamp_start, activity.timestamp_finish);
+    const shareText = [
+        `*${activity.title}*`,
+        ``,
+        `🗓️ ${dateRange}`,
+        `📍 Location: ${activity.location || 'N/A'}`,
+        `👥 Organized by: ${activity.organizer}`,
+        ``,
+        `${activity.excerpt || ''}`
+    ].join('\n');
+
+    if (navigator.share) {
+        navigator.share({
+            title: activity.title,
+            text: shareText
+        }).catch(err =&gt; {
+            console.warn('Share failed:', err);
+            showNotification('error', 'Sharing Failed', 'Could not open native sharing.');
+        });
+    } else {
+        navigator.clipboard.writeText(shareText)
+            .then(() =&gt; {
+                showNotification('success', 'Copied', 'Activity details copied to clipboard.');
+            })
+            .catch(() =&gt; {
+                showNotification('error', 'Copy Failed', 'Unable to copy details to clipboard.');
+            });
+    }
+}
+
+function createMiniSliderItems(activity) {
+    if (!activity || typeof activity !== 'object') return '';
+
+    const isEvent = activity.class === &quot;EVENT&quot;;
+    let items = '';
+
+    items += `
+        &lt;div class=&quot;mini-slide&quot;&gt;
+            &lt;div class=&quot;slide-content&quot;&gt;
+                &lt;h4 class=&quot;slide-title&quot;&gt;Info&lt;/h4&gt;
+                &lt;p class=&quot;slide-text&quot;&gt;${activity.excerpt}&lt;/p&gt;
+                ${isEvent ? `
+                    &lt;div class=&quot;event-details&quot;&gt;
+                        &lt;div class=&quot;detail-item&quot;&gt;
+                            &lt;i class=&quot;fas fa-calendar-day&quot;&gt;&lt;/i&gt;
+                            &lt;span&gt;${formatReadableDateRange(activity.timestamp_start, activity.timestamp_finish)}&lt;/span&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                ` : `
+                    &lt;div class=&quot;project-details&quot;&gt;
+                        &lt;div class=&quot;detail-item&quot;&gt;
+                            &lt;i class=&quot;fas fa-calendar-day&quot;&gt;&lt;/i&gt;
+                            &lt;span&gt;${formatReadableDateRange(activity.timestamp_start, activity.timestamp_finish)}&lt;/span&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                `}
+            &lt;/div&gt;
+        &lt;/div&gt;
+    `;
+
+    if (activity.location &amp;&amp; activity.map_link) {
+        items += `
+            &lt;div class=&quot;mini-slide&quot;&gt;
+                &lt;div class=&quot;slide-content&quot;&gt;
+                    &lt;h4 class=&quot;slide-title&quot;&gt;Location&lt;/h4&gt;
+                    &lt;p class=&quot;slide-text&quot;&gt;${activity.location}&lt;/p&gt;
+                    &lt;a href=&quot;${activity.map_link}&quot; target=&quot;_blank&quot; class=&quot;map-link&quot;&gt;
+                        &lt;i class=&quot;fas fa-external-link-alt&quot;&gt;&lt;/i&gt; View on Map
+                    &lt;/a&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        `;
+    }
+
+    if (isEvent) {
+        items += `
+            &lt;div class=&quot;mini-slide&quot;&gt;
+                &lt;div class=&quot;slide-content&quot;&gt;
+                    &lt;h4 class=&quot;slide-title&quot;&gt;Attendance&lt;/h4&gt;
+                    &lt;div class=&quot;attendance-meter&quot;&gt;
+                        &lt;div class=&quot;meter-track&quot;&gt;
+                            &lt;div class=&quot;meter-progress&quot; style=&quot;width: ${(activity.attendees / activity.capacity) * 100}%&quot;&gt;&lt;/div&gt;
+                        &lt;/div&gt;
+                        &lt;div class=&quot;meter-text&quot;&gt;
+                            &lt;span&gt;${activity.attendees} / ${activity.capacity} attendees&lt;/span&gt;
+                            &lt;span&gt;${Math.round((activity.attendees / activity.capacity) * 100)}% full&lt;/span&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        `;
+
+        const eventStart = activity.timestamp_start ? new Date(activity.timestamp_start) : null;
+        const now = new Date();
+
+        if (eventStart &amp;&amp; !isNaN(eventStart) &amp;&amp; eventStart &gt; now) {
+            items += `
+                &lt;div class=&quot;mini-slide&quot;&gt;
+                    &lt;div class=&quot;slide-content&quot;&gt;
+                        &lt;h4 class=&quot;slide-title&quot;&gt;Countdown&lt;/h4&gt;
+                        &lt;div class=&quot;countdown-timer&quot; data-event-date=&quot;${eventStart.toISOString()}&quot;&gt;
+                            &lt;div class=&quot;countdown-item&quot;&gt;
+                                &lt;span class=&quot;countdown-number days&quot;&gt;00&lt;/span&gt;
+                                &lt;span class=&quot;countdown-label&quot;&gt;Days&lt;/span&gt;
+                            &lt;/div&gt;
+                            &lt;div class=&quot;countdown-item&quot;&gt;
+                                &lt;span class=&quot;countdown-number hours&quot;&gt;00&lt;/span&gt;
+                                &lt;span class=&quot;countdown-label&quot;&gt;Hours&lt;/span&gt;
+                            &lt;/div&gt;
+                            &lt;div class=&quot;countdown-item&quot;&gt;
+                                &lt;span class=&quot;countdown-number minutes&quot;&gt;00&lt;/span&gt;
+                                &lt;span class=&quot;countdown-label&quot;&gt;Minutes&lt;/span&gt;
+                            &lt;/div&gt;
+                            &lt;div class=&quot;countdown-item&quot;&gt;
+                                &lt;span class=&quot;countdown-number seconds&quot;&gt;00&lt;/span&gt;
+                                &lt;span class=&quot;countdown-label&quot;&gt;Seconds&lt;/span&gt;
+                            &lt;/div&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            `;
+        }
+    } else {
+        if (typeof activity.progress !== 'undefined') {
+            items += `
+                &lt;div class=&quot;mini-slide&quot;&gt;
+                    &lt;div class=&quot;slide-content&quot;&gt;
+                        &lt;h4 class=&quot;slide-title&quot;&gt;Project Progress&lt;/h4&gt;
+                        &lt;div class=&quot;progress-meter&quot;&gt;
+                            &lt;div class=&quot;meter-track&quot;&gt;
+                                &lt;div class=&quot;meter-progress&quot; style=&quot;width: ${activity.progress}%&quot;&gt;&lt;/div&gt;
+                            &lt;/div&gt;
+                            &lt;div class=&quot;meter-text&quot;&gt;
+                                &lt;span&gt;${activity.progress}% complete&lt;/span&gt;
+                            &lt;/div&gt;
+                        &lt;/div&gt;
+                        &lt;div class=&quot;volunteers-info&quot;&gt;
+                            &lt;i class=&quot;fas fa-users&quot;&gt;&lt;/i&gt;
+                            &lt;span&gt;${activity.volunteers} / ${activity.target} volunteers&lt;/span&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            `;
+        }
+        if (activity.materials_needed &amp;&amp; activity.materials_needed.length &gt; 0) {
+            items += `
+                &lt;div class=&quot;mini-slide&quot;&gt;
+                    &lt;div class=&quot;slide-content&quot;&gt;
+                        &lt;h4 class=&quot;slide-title&quot;&gt;Materials Needed&lt;/h4&gt;
+                        &lt;ul class=&quot;materials-list&quot;&gt;
+                            ${activity.materials_needed.map(item =&gt; `&lt;li&gt;${item}&lt;/li&gt;`).join('')}
+                        &lt;/ul&gt;
+                        &lt;button class=&quot;donate-button&quot;&gt;
+                            &lt;i class=&quot;fas fa-hand-holding-heart&quot;&gt;&lt;/i&gt; Donate Items
+                        &lt;/button&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            `;
+        }
+    }
+
+    return items;
+}
+
+function getOrdinal(n) {
+    const s = [&quot;th&quot;, &quot;st&quot;, &quot;nd&quot;, &quot;rd&quot;],
+        v = n % 100;
+    return n + (s[(v - 20) % 10] || s[v] || s[0]);
+}
+
+function formatReadableDateRange(startTimestamp, endTimestamp) {
+    const start = new Date(startTimestamp);
+    const end = new Date(endTimestamp);
+
+    const sameDay = start.toDateString() === end.toDateString();
+    const sameYear = start.getFullYear() === end.getFullYear();
+
+    if (sameDay) {
+        return `${start.toLocaleDateString('en-US', {
+        weekday: 'short',
+        day: 'numeric',
+        month: 'short',
+        year: 'numeric'
+    }).replace(/\d+/, d =&gt; getOrdinal(parseInt(d)))} | ${formatReadableTime(start)} - ${formatReadableTime(end)} | EAT`;
+    }
+
+    if (sameYear) {
+        return `${getOrdinal(start.getDate())} ${start.toLocaleString('en-US', { month: 'short' })} - ${getOrdinal(end.getDate())} ${end.toLocaleString('en-US', { month: 'short' })} | ${start.getFullYear()}`;
+    }
+
+    return `${getOrdinal(start.getDate())} ${start.toLocaleString('en-US', { month: 'short' })} ${start.getFullYear()} - ${getOrdinal(end.getDate())} ${end.toLocaleString('en-US', { month: 'short' })} ${end.getFullYear()}`;
+}
+
+function formatReadableTime(date) {
+    return date.toLocaleTimeString('en-US', {
+        hour: 'numeric',
+        minute: '2-digit',
+        hour12: true
+    });
+}
+
+function initMiniSlider(cardElement) {
+    if (!cardElement) return;
+
+    const container = cardElement.querySelector('.mini-slider-container');
+    const track = cardElement.querySelector('.mini-slider-track');
+    const slides = cardElement.querySelectorAll('.mini-slide');
+    const prevBtn = cardElement.querySelector('.mini-slider-prev');
+    const nextBtn = cardElement.querySelector('.mini-slider-next');
+    const indicatorLine = cardElement.querySelector('.indicator-line');
+
+    if (!container || !track || slides.length === 0) return;
+
+    let currentSlide = 0;
+    const slideCount = slides.length;
+    const slideWidth = 100;
+
+    updateSliderPosition();
+
+    prevBtn.addEventListener('click', () =&gt; {
+        currentSlide = (currentSlide - 1 + slideCount) % slideCount;
+        updateSliderPosition();
+    });
+
+    nextBtn.addEventListener('click', () =&gt; {
+        currentSlide = (currentSlide + 1) % slideCount;
+        updateSliderPosition();
+    });
+
+    function updateSliderPosition() {
+        track.style.transform = `translateX(-${currentSlide * slideWidth}%)`;
+
+        indicatorLine.style.width = `${100 / slideCount}%`;
+        indicatorLine.style.transform = `translateX(${currentSlide * 100}%)`;
+
+        prevBtn.disabled = currentSlide === 0;
+        nextBtn.disabled = currentSlide === slideCount - 1;
+    }
+
+    const countdowns = cardElement.querySelectorAll('.countdown-timer');
+    countdowns.forEach(initCountdownTimer);
+}
+
+function initCountdownTimer(timerElement) {
+    if (!timerElement) return;
+
+    const eventDate = new Date(timerElement.dataset.eventDate);
+    const daysElement = timerElement.querySelector('.days');
+    const hoursElement = timerElement.querySelector('.hours');
+    const minutesElement = timerElement.querySelector('.minutes');
+    const secondsElement = timerElement.querySelector('.seconds');
+
+    function updateCountdown() {
+        const now = new Date();
+        const diff = eventDate - now;
+
+        if (diff &lt;= 0) {
+            daysElement.textContent = '00';
+            hoursElement.textContent = '00';
+            minutesElement.textContent = '00';
+            secondsElement.textContent = '00';
+            return;
+        }
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+        daysElement.textContent = days.toString().padStart(2, '0');
+        hoursElement.textContent = hours.toString().padStart(2, '0');
+        minutesElement.textContent = minutes.toString().padStart(2, '0');
+        secondsElement.textContent = seconds.toString().padStart(2, '0');
+    }
+
+    updateCountdown();
+    const countdownInterval = setInterval(updateCountdown, 1000);
+    timerElement.dataset.intervalId = countdownInterval;
+}
+
+function updatePaginationControls(totalPages) {
+    paginationNumbers.innerHTML = '';
+
+    prevButton.disabled = currentActivityPage === 1;
+
+    const maxVisiblePages = 5;
+    let startPage = Math.max(1, currentActivityPage - Math.floor(maxVisiblePages / 2));
+    let endPage = Math.min(totalPages, startPage + maxVisiblePages - 1);
+
+    if (endPage - startPage + 1 &lt; maxVisiblePages) {
+        startPage = Math.max(1, endPage - maxVisiblePages + 1);
+    }
+
+    if (startPage &gt; 1) {
+        const pageElement = document.createElement('button');
+        pageElement.className = 'pagination-number' + (1 === currentActivityPage ? ' active' : '');
+        pageElement.textContent = 1;
+        pageElement.addEventListener('click', () =&gt; {
+            currentActivityPage = 1;
+            scrollToActivitiesTop();
+            renderActivitiesList();
+        });
+        paginationNumbers.appendChild(pageElement);
+
+        if (startPage &gt; 2) {
+            const ellipsis = document.createElement('span');
+            ellipsis.className = 'pagination-ellipsis';
+            ellipsis.textContent = '...';
+            paginationNumbers.appendChild(ellipsis);
+        }
+    }
+
+    for (let i = startPage; i &lt;= endPage; i++) {
+        const pageElement = document.createElement('button');
+        pageElement.className = 'pagination-number' + (i === currentActivityPage ? ' active' : '');
+        pageElement.textContent = i;
+        pageElement.addEventListener('click', () =&gt; {
+            currentActivityPage = i;
+            scrollToActivitiesTop();
+            renderActivitiesList();
+        });
+        paginationNumbers.appendChild(pageElement);
+    }
+
+    if (endPage &lt; totalPages) {
+        if (endPage &lt; totalPages - 1) {
+            const ellipsis = document.createElement('span');
+            ellipsis.className = 'pagination-ellipsis';
+            ellipsis.textContent = '...';
+            paginationNumbers.appendChild(ellipsis);
+        }
+
+        const pageElement = document.createElement('button');
+        pageElement.className = 'pagination-number' + (totalPages === currentActivityPage ? ' active' : '');
+        pageElement.textContent = totalPages;
+        pageElement.addEventListener('click', () =&gt; {
+            currentActivityPage = totalPages;
+            scrollToActivitiesTop();
+            renderActivitiesList();
+        });
+        paginationNumbers.appendChild(pageElement);
+    }
+
+    nextButton.disabled = currentActivityPage === totalPages || totalPages === 0;
+}
+
+function animateCardsIn() {
+    const cards = document.querySelectorAll('.activity-card.list-view');
+
+    cards.forEach((card, index) =&gt; {
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(20px)';
+        card.style.transition = 'none';
+
+        setTimeout(() =&gt; {
+            card.style.transition = 'opacity 0.6s var(--ease-out-expo), transform 0.6s var(--ease-out-expo)';
+            card.style.transitionDelay = `${index * 0.1}s`;
+            card.style.opacity = '1';
+            card.style.transform = 'translateY(0)';
+        }, 50);
+    });
+}
+
+function toCalendarString(date) {
+    const pad = num =&gt; num.toString().padStart(2, '0');
+    return date.getFullYear().toString() +
+        pad(date.getMonth() + 1) +
+        pad(date.getDate()) +
+        &quot;T&quot; +
+        pad(date.getHours()) +
+        pad(date.getMinutes()) +
+        pad(date.getSeconds());
+}
+
+function generateIcsCalendar(title, startISO, endISO, description, location) {
+    return `BEGIN:VCALENDAR
+    VERSION:2.0
+    BEGIN:VEVENT
+    SUMMARY:${decodeURIComponent(title)}
+    DTSTART:${startISO}
+    DTEND:${endISO}
+    DESCRIPTION:${decodeURIComponent(description)}
+    LOCATION:${decodeURIComponent(location)}
+    END:VEVENT
+    END:VCALENDAR`;
+}
+
+function generateGoogleURL(title, startLocal, endLocal, description, location) {
+    return `https://calendar.google.com/calendar/render?action=TEMPLATE&amp;dates=${startLocal}/${endLocal}&amp;location=${location}&amp;text=${title}&amp;details=${description}`;
+}
+
+function generateYahooURL(title, startLocal, endLocal, description, location) {
+    return `https://calendar.yahoo.com/?v=60&amp;view=d&amp;type=20&amp;title=${title}&amp;st=${startLocal}&amp;et=${endLocal}&amp;desc=${description}&amp;in_loc=${location}`;
+}
+
+function generateOutlookURL(startLocal, endLocal, title, description, location) {
+    return `https://outlook.live.com/calendar/0/deeplink/compose?rru=addevent&amp;startdt=${startLocal}&amp;enddt=${endLocal}&amp;allday=false&amp;subject=${title}&amp;body=${description}&amp;location=${location}`;
+}
+
+function scrollToActivitiesTop() {
+    console.log(101);
+
+    const offset = 80;
+    const top = document.body.getBoundingClientRect().top + window.pageYOffset - offset;
+    window.scrollTo({
+        top,
+        behavior: 'smooth'
+    });
+}
+&lt;/script&gt;
+
+&lt;script&gt;
+let currentFormFields = [];
+
+document.addEventListener('DOMContentLoaded', () =&gt; {
+    const modalOverlay = document.getElementById('registrationModal');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+    const registrationForm = document.getElementById('registrationForm');
+    const submitButton = document.getElementById('submitButton');
+    const submitMasterBoxText = document.getElementById('submitMasterBoxText');
+    const submitSpinner = document.getElementById('submitSpinner');
+    const successMessage = document.getElementById('successMessage');
+    const successText = document.getElementById('successText');
+    const dynamicFormFields = document.getElementById('dynamicFormFields');
+    const modalTitle = document.getElementById('modalTitle');
+
+    closeModalBtn?.addEventListener('click', closeModal);
+
+    modalOverlay?.addEventListener('click', (e) =&gt; {
+        if (e.target === modalOverlay) {
+            closeModal();
+        }
+    });
+
+    document.addEventListener('keydown', (e) =&gt; {
+        if (e.key === 'Escape' &amp;&amp; modalOverlay?.classList.contains('active')) {
+            closeModal();
+        }
+    });
+
+    registrationForm?.addEventListener('submit', async (e) =&gt; {
+        e.preventDefault();
+        if (!validateForm()) return;
+
+        submitButton.disabled = true;
+        submitSpinner.style.display = 'inline-block';
+        submitMasterBoxText.textContent = 'Processing...';
+
+        const formData = new FormData(registrationForm);
+        const activityId = registrationForm.dataset.activityId;
+
+        if (activityId) {
+            formData.append('activity_id', activityId);
+        }
+
+        for (const [key, value] of formData.entries()) {
+            console.log(`${key}:`, value);
+        }
+
+        try {
+            const response = await fetch('actions/register.php', {
+                method: 'POST',
+                body: formData
+            });
+            const result = await response.json();
+
+            console.log('result', result);
+
+            if (result.success) {
+                registrationForm.style.display = 'none';
+                successMessage.classList.add('active');
+                showNotification('success', 'Thank You', result.message || 'Registration successful!');
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            } else {
+                showNotification('error', 'Submission Error', result.message || 'An error occurred.');
+            }
+        } catch (err) {
+            console.error('Submission error:', err);
+            showNotification('error', 'Submission Error', 'Could not process your request.');
+        } finally {
+            submitButton.disabled = false;
+            submitSpinner.style.display = 'none';
+            submitMasterBoxText.textContent = 'Submit';
+        }
+    });
+});
+
+function openModal() {
+    const modalOverlay = document.getElementById('registrationModal');
+
+    modalOverlay.classList.add('active');
+    document.body.style.overflow = 'hidden';
+}
+
+function closeModal() {
+    const modalOverlay = document.getElementById('registrationModal');
+
+    modalOverlay.classList.remove('active');
+    document.body.style.overflow = '';
+    resetFormModal();
+}
+
+function resetFormModal() {
+    const registrationForm = document.getElementById('registrationForm');
+    const successMessage = document.getElementById('successMessage');
+    const successText = document.getElementById('successText');
+    const submitButton = document.getElementById('submitButton');
+    const submitSpinner = document.getElementById('submitSpinner');
+    const submitMasterBoxText = document.getElementById('submitMasterBoxText');
+    const dynamicFormFields = document.getElementById('dynamicFormFields');
+
+    successMessage.classList.remove('active');
+    successText.textContent = '';
+    registrationForm.style.display = '';
+    registrationForm.dataset.activityId = '';
+    submitButton.disabled = false;
+    submitSpinner.style.display = 'none';
+    submitMasterBoxText.textContent = 'Submit';
+    dynamicFormFields.innerHTML = '';
+    currentFormFields = [];
+}
+
+async function openActivityModal(activityId) {
+    const modalTitle = document.getElementById('modalTitle');
+    const successText = document.getElementById('successText');
+    const submitMasterBoxText = document.getElementById('submitMasterBoxText');
+    const dynamicFormFields = document.getElementById('dynamicFormFields');
+
+    const activityImage = document.getElementById('activityImage');
+    const activityTitle = document.getElementById('activityTitle');
+    const activityDate = document.getElementById('activityDate');
+    const activityTime = document.getElementById('activityTime');
+    const activityLocation = document.getElementById('activityLocation');
+    const activityDescription = document.getElementById('activityDescription');
+    const registrationForm = document.getElementById('registrationForm');
+
+    try {
+        const response = await fetch(`actions/activities.php?id=${encodeURIComponent(activityId)}`);
+        const data = await response.json();
+
+        if (!data || !data.form_fields) {
+            console.error('No valid form data returned for activity:', activityId);
+            return;
+        }
+
+        modalTitle.textContent = data.title || 'Registration Form';
+        submitMasterBoxText.textContent = data.submit_text || 'Submit';
+        successText.textContent = data.success_message || 'Thank you for registering!';
+
+        if (activityImage) {
+            if (data.image) {
+                activityImage.src = data.image;
+                activityImage.style.display = 'block';
+                activityImage.onerror = () =&gt; {
+                    activityImage.style.display = 'none';
+                };
+            } else {
+                activityImage.style.display = 'none';
+            }
+        }
+
+        if (activityTitle) activityTitle.textContent = data.title || '';
+        if (activityDescription) activityDescription.textContent = data.description || '';
+        if (activityLocation) activityLocation.textContent = data.location || 'TBA';
+
+        const start = new Date(data.start_time);
+        const end = new Date(data.end_time);
+
+        if (activityDate) {
+            activityDate.textContent = start.toLocaleDateString(undefined, {
+                weekday: 'short',
+                year: 'numeric',
+                month: 'short',
+                day: 'numeric'
+            });
+        }
+
+        if (activityTime) {
+            const startTime = start.toLocaleTimeString([], {
+                hour: '2-digit',
+                minute: '2-digit'
+            });
+            const endTime = end.toLocaleTimeString([], {
+                hour: '2-digit',
+                minute: '2-digit'
+            });
+            activityTime.textContent = `${startTime} - ${endTime}`;
+        }
+
+        registrationForm.dataset.activityId = activityId;
+
+        currentFormFields = data.form_fields;
+        renderDynamicFields(currentFormFields, dynamicFormFields);
+        openModal();
+        attachBlurValidation(currentFormFields);
+    } catch (e) {
+        console.error('Error fetching activity form data:', e);
+    }
+}
+
+
+function renderDynamicFields(fields, container) {
+    container.innerHTML = '';
+
+    fields.forEach(field =&gt; {
+        const fieldGroup = document.createElement('div');
+        fieldGroup.className = 'form-masterbox-group';
+        fieldGroup.dataset.fieldId = field.id;
+
+        const label = document.createElement('label');
+        label.className = 'form-masterbox-label';
+        label.htmlFor = field.id;
+        label.textContent = field.label || 'Untitled Field';
+
+        if (field.required) {
+            const requiredSpan = document.createElement('span');
+            requiredSpan.className = 'required';
+            requiredSpan.textContent = '*';
+            label.appendChild(requiredSpan);
+        }
+        fieldGroup.appendChild(label);
+
+        let inputElem;
+
+        switch (field.type) {
+            case 'text':
+            case 'email':
+            case 'tel':
+            case 'number':
+                inputElem = document.createElement('input');
+                inputElem.type = field.type;
+                inputElem.id = field.id;
+                inputElem.name = field.id;
+                inputElem.placeholder = field.placeholder || '';
+                inputElem.required = !!field.required;
+                if (field.validation &amp;&amp; field.validation.pattern) {
+                    inputElem.pattern = field.validation.pattern;
+                    inputElem.title = field.validation.message;
+                }
+                break;
+
+            case 'file':
+                inputElem = document.createElement('input');
+                inputElem.type = 'file';
+                inputElem.id = field.id;
+                inputElem.name = field.id;
+                inputElem.required = !!field.required;
+                break;
+
+            case 'textarea':
+                inputElem = document.createElement('textarea');
+                inputElem.id = field.id;
+                inputElem.name = field.id;
+                inputElem.placeholder = field.placeholder || '';
+                inputElem.required = !!field.required;
+                break;
+
+            case 'select':
+                inputElem = document.createElement('select');
+                inputElem.id = field.id;
+                inputElem.name = field.id;
+                inputElem.required = !!field.required;
+
+                if (Array.isArray(field.options)) {
+                    field.options.forEach(opt =&gt; {
+                        const optEl = document.createElement('option');
+                        optEl.value = opt.value;
+                        optEl.textContent = opt.label;
+                        inputElem.appendChild(optEl);
+                    });
+                }
+                break;
+
+            case 'radio':
+                const radioGroup = document.createElement('div');
+                radioGroup.className = 'radio-masterbox-group';
+
+                if (Array.isArray(field.options)) {
+                    field.options.forEach(opt =&gt; {
+                        const optionDiv = document.createElement('div');
+                        optionDiv.className = 'radio-masterbox-option';
+
+                        const radioInput = document.createElement('input');
+                        radioInput.type = 'radio';
+                        radioInput.id = `${field.id}_${opt.value}`;
+                        radioInput.name = field.id;
+                        radioInput.value = opt.value;
+                        radioInput.required = !!field.required;
+
+                        const radioLabel = document.createElement('label');
+                        radioLabel.htmlFor = radioInput.id;
+                        radioLabel.textContent = opt.label;
+
+                        optionDiv.appendChild(radioInput);
+                        optionDiv.appendChild(radioLabel);
+                        radioGroup.appendChild(optionDiv);
+                    });
+                }
+                fieldGroup.appendChild(radioGroup);
+                break;
+
+            case 'checkbox':
+                const checkboxDiv = document.createElement('div');
+                checkboxDiv.className = 'checkbox-masterbox-group';
+
+                const singleOpt = document.createElement('div');
+                singleOpt.className = 'checkbox-masterbox-option';
+
+                const chkInput = document.createElement('input');
+                chkInput.type = 'checkbox';
+                chkInput.id = field.id;
+                chkInput.name = field.id;
+                chkInput.required = !!field.required;
+
+                const chkLabel = document.createElement('label');
+                chkLabel.htmlFor = field.id;
+                chkLabel.textContent = field.label;
+
+                if (field.link) {
+                    const link = document.createElement('a');
+                    link.href = field.link;
+                    link.className = 'form-masterbox-link';
+                    link.textContent = field.link_text || 'Learn more';
+                    link.target = '_blank';
+                    chkLabel.appendChild(link);
+                }
+
+                singleOpt.appendChild(chkInput);
+                singleOpt.appendChild(chkLabel);
+                checkboxDiv.appendChild(singleOpt);
+                fieldGroup.appendChild(checkboxDiv);
+                break;
+
+            default:
+                inputElem = document.createElement('input');
+                inputElem.type = 'text';
+                inputElem.id = field.id;
+                inputElem.name = field.id;
+                inputElem.placeholder = field.placeholder || '';
+                inputElem.required = !!field.required;
+                break;
+        }
+
+        if (
+            field.type !== 'radio' &amp;&amp;
+            field.type !== 'checkbox'
+        ) {
+            inputElem.className = 'form-masterbox-control';
+            fieldGroup.appendChild(inputElem);
+        }
+
+        const errorDiv = document.createElement('div');
+        errorDiv.className = 'error-masterbox-message';
+        errorDiv.textContent = field.validation?.message || 'This field is required';
+        fieldGroup.appendChild(errorDiv);
+
+        container.appendChild(fieldGroup);
+    });
+
+    handleConditionalFields(fields);
+}
+
+function handleConditionalFields(fields) {
+    fields.forEach(field =&gt; {
+        if (!field.show_if) return;
+
+        const [parentId, expectedValue] = field.show_if;
+        const fieldGroup = document.querySelector(`[data-field-id=&quot;${field.id}&quot;]`);
+
+        if (!fieldGroup) return;
+
+        const parentInputs = document.getElementsByName(parentId);
+
+        const checkCondition = () =&gt; {
+            let currentVal = null;
+
+            if (parentInputs.length &gt; 1 &amp;&amp; parentInputs[0].type === 'radio') {
+                const checkedRadio = [...parentInputs].find(r =&gt; r.checked);
+                currentVal = checkedRadio ? checkedRadio.value : null;
+            } else {
+                currentVal = parentInputs[0].value;
+            }
+
+            if (currentVal === expectedValue) {
+                fieldGroup.classList.add('active');
+                const inputInside = fieldGroup.querySelector('input, select, textarea');
+                if (inputInside) inputInside.setAttribute('required', 'true');
+            } else {
+                fieldGroup.classList.remove('active');
+                const inputInside = fieldGroup.querySelector('input, select, textarea');
+                if (inputInside) inputInside.removeAttribute('required');
+                fieldGroup.classList.remove('error');
+            }
+        };
+
+        checkCondition();
+
+        parentInputs.forEach(inputEl =&gt; {
+            inputEl.addEventListener('change', checkCondition);
+            inputEl.addEventListener('input', checkCondition);
+        });
+    });
+}
+
+function attachBlurValidation(fields) {
+    fields.forEach(field =&gt; {
+        const el = document.querySelector(`[name=&quot;${field.id}&quot;]`);
+        if (!el) return;
+
+        el.addEventListener('blur', () =&gt; {
+            validateField(field);
+        });
+    });
+}
+
+function validateField(field) {
+    const fieldGroup = document.querySelector(`[data-field-id=&quot;${field.id}&quot;]`);
+    if (!fieldGroup) return;
+    const inputEl = document.querySelector(`[name=&quot;${field.id}&quot;]`);
+
+    if (!inputEl) return;
+
+    if (field.required &amp;&amp; !inputEl.value.trim()) {
+        fieldGroup.classList.add('error');
+        return false;
+    } else {
+        fieldGroup.classList.remove('error');
+    }
+
+    if (field.validation &amp;&amp; field.validation.pattern &amp;&amp; inputEl.value) {
+        const regex = new RegExp(field.validation.pattern);
+        if (!regex.test(inputEl.value)) {
+            fieldGroup.classList.add('error');
+            fieldGroup.querySelector('.error-masterbox-message').textContent = field.validation.message;
+            return false;
+        } else {
+            fieldGroup.classList.remove('error');
+        }
+    }
+
+    return true;
+}
+
+function validateForm() {
+    let isValid = true;
+    currentFormFields.forEach(field =&gt; {
+        if (!validateField(field)) {
+            isValid = false;
+        }
+    });
+    return isValid;
+}
+&lt;/script&gt;
+
+&lt;style&gt;
+/*asic Activity Elements */
+.slider-controls {
+    display: flex;
+    margin-top: 3.2rem;
+    margin-bottom: 3rem;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md);
+}
+
+.view-all {
+    background: var(--white);
+    border: 1px solid var(--light-gray);
+    color: var(--dark-gray);
+    width: auto;
+    padding: 0 var(--space-lg);
+    height: 40px;
+    border-radius: var(--radius-xl);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    box-shadow: var(--shadow-sm);
+}
+
+.view-all:hover {
+    background: var(--primary-extra-light);
+    color: var(--primary);
+    border-color: var(--primary-light);
+}
+
+.view-all i {
+    font-size: 0.9em;
+    margin-left: var(--space-md);
+}
+
+.slider-nav {
+    display: flex;
+    gap: var(--space-xs);
+}
+
+.slider-prev,
+.slider-next,
+.pagination-prev,
+.pagination-next {
+    background: var(--white);
+    border: 1px solid var(--light-gray);
+    color: var(--dark-gray);
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-round);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    box-shadow: var(--shadow-sm);
+}
+
+.slider-prev:hover,
+.slider-next:hover,
+.pagination-prev:hover,
+.pagination-next:hover {
+    background: var(--primary-extra-light);
+    color: var(--primary);
+    border-color: var(--primary-light);
+}
+
+.slider-prev:disabled,
+.slider-next:disabled,
+.pagination-prev:disabled,
+.pagination-next:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    background: var(--light-gray);
+    color: var(--medium-gray);
+}
+
+.slider-container {
+    padding: 0 var(--space-md);
+}
+
+.activity-card-slider {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    background: var(--white);
+}
+
+.activity-card {
+    transition: transform 0.6s var(--ease-out-expo), opacity 0.6s ease;
+    width: 100%;
+}
+
+.activity-card-inner {
+    display: flex;
+    flex-direction: column;
+}
+
+.activity-media {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+}
+
+.image-container {
+    aspect-ratio: 1 / 1;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.activity-image {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: auto;
+    height: 100%;
+    max-width: 100%;
+    object-fit: cover;
+    transition: opacity var(--transition-medium);
+}
+
+.image-blur {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    filter: blur(10px);
+    opacity: 0.7;
+    z-index: -1;
+}
+
+.image-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.3) 50%, rgba(0, 0, 0, 0) 100%);
+}
+
+.info-badge {
+    position: absolute;
+    bottom: var(--space-sm);
+    right: var(--space-sm);
+    background: var(--white);
+    padding: var(--space-xs) var(--space-sm);
+    border-radius: var(--radius-xl);
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--dark-gray);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 80%;
+    box-shadow: var(--shadow-sm);
+}
+
+.info-badge.upcoming {
+    background: var(--accent-light);
+    color: var(--accent-dark);
+}
+
+.info-badge.ongoing {
+    background: var(--primary-extra-light);
+    color: var(--primary-dark);
+}
+
+.info-badge.past {
+    background: var(--light-gray);
+    color: var(--medium-gray);
+}
+
+.activity-content {
+    display: flex;
+    flex-direction: column;
+    padding: var(--space-md);
+    flex: 1;
+}
+
+.content-top {
+    margin-bottom: var(--space-md);
+}
+
+.activity-title {
+    font-size: var(--h4);
+    margin: 0 0 var(--space-xs) 0;
+    color: var(--secondary);
+    font-weight: 700;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.activity-organizer {
+    background: var(--white);
+    border: 1px solid var(--light-gray);
+    color: var(--dark-gray);
+    width: auto;
+    padding: 0 var(--space-lg);
+    height: 40px;
+    border-radius: var(--radius-xl);
+    display: flex;
+    gap: var(--space-xs);
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    box-shadow: var(--shadow-md);
+    margin-bottom: var(--space-lg);
+}
+
+.organizer-avatar {
+    width: 30px;
+    height: 30px;
+    border-radius: var(--radius-round);
+    overflow: hidden;
+}
+
+.organizer-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.organizer-name {
+    color: var(--medium-gray);
+}
+
+.content-middle {
+    margin-bottom: var(--space-md) 0;
+    flex: 1;
+}
+
+.mini-slider-bar-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    margin-bottom: 0;
+}
+
+.mini-slider-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+}
+
+.mini-slider-track {
+    display: flex;
+    transition: transform var(--transition-medium);
+    width: 100%;
+}
+
+.mini-slider {
+    flex: 1;
+    overflow: hidden;
+}
+
+.mini-slide {
+    margin-top: 0.75rem;
+    min-width: 100%;
+    padding: 0 var(--space-xs);
+    box-sizing: border-box;
+    padding-bottom: var(--space-sm);
+}
+
+.slide-content {
+    min-height: 220px;
+}
+
+.slide-title {
+    font-size: var(--h6);
+    margin: 0 0 var(--space-xs) 0;
+    color: var(--secondary);
+}
+
+.slide-text {
+    color: var(--medium-gray);
+    margin: 0 0 var(--space-sm) 0;
+    line-height: 1.5;
+}
+
+.event-details,
+.project-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+    margin-top: var(--space-sm);
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    color: var(--medium-gray);
+}
+
+.detail-item i {
+    color: var(--primary);
+}
+
+.map-link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-xs);
+    font-size: 0.975rem;
+    color: var(--primary);
+    text-decoration: none;
+    margin-top: var(--space-xs);
+    transition: color var(--transition-fast);
+}
+
+.map-link:hover {
+    color: var(--primary-dark);
+}
+
+.attendance-meter,
+.progress-meter {
+    margin: var(--space-sm) 0;
+}
+
+.meter-track {
+    height: 6px;
+    background: var(--light-gray);
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    margin-bottom: var(--space-xs);
+}
+
+.meter-progress {
+    height: 100%;
+    background: var(--primary);
+    border-radius: var(--radius-xl);
+    transition: width var(--transition-slow);
+}
+
+.meter-text {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: var(--medium-gray);
+}
+
+.volunteers-info {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    font-size: 0.975rem;
+    color: var(--medium-gray);
+    margin-top: var(--space-sm);
+}
+
+.volunteers-info i {
+    color: var(--primary);
+}
+
+.countdown-timer {
+    display: flex;
+    gap: var(--space-md);
+    margin-top: var(--space-md);
+}
+
+.countdown-item {
+    text-align: center;
+}
+
+.countdown-number {
+    display: block;
+    font-size: var(--h4);
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.countdown-label {
+    display: block;
+    font-size: 0.7rem;
+    color: var(--medium-gray);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.materials-list {
+    margin: var(--space-sm) 0;
+    padding-left: var(--space-md);
+    font-size: 0.9rem;
+    color: var(--medium-gray);
+}
+
+.materials-list li {
+    margin-bottom: var(--space-xs);
+}
+
+.donate-button {
+    background: var(--accent-extra-light);
+    color: var(--accent-dark);
+    border: none;
+    padding: var(--space-xs) var(--space-sm);
+    border-radius: var(--radius-md);
+    font-size: 0.975rem;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-xs);
+    margin-top: var(--space-sm);
+}
+
+.donate-button:hover {
+    background: var(--accent-light);
+}
+
+.slider-indicator {
+    flex: 1;
+    height: 2px;
+    background: var(--light-gray);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    position: relative;
+}
+
+.indicator-line {
+    position: absolute;
+    height: 100%;
+    background: var(--primary);
+    transition: all var(--transition-medium);
+}
+
+.mini-slider-prev,
+.mini-slider-next {
+    background: transparent;
+    border: none;
+    color: var(--medium-gray);
+    width: 30px;
+    height: 30px;
+    border-radius: var(--radius-round);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.mini-slider-prev:hover,
+.mini-slider-next:hover {
+    background: var(--primary-extra-light);
+    color: var(--primary);
+}
+
+.mini-slider-prev:disabled,
+.mini-slider-next:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+.content-bottom {
+    margin-top: auto;
+}
+
+/* Action Buttons */
+
+.action-buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: var(--space-md);
+}
+
+.action-buttons.has-calendar .cta-wrap {
+    flex: 1;
+    margin-right: 0.75rem;
+}
+
+.action-buttons.has-calendar .calendar-wrap {
+    flex: 0 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.action-buttons.no-calendar {
+    justify-content: center;
+}
+
+.action-buttons.no-calendar .cta-wrap {
+    flex: 1;
+    max-width: 100%;
+}
+
+.action-buttons.no-calendar .cta-button {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cta-button {
+    display: block;
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: 2rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    text-align: center;
+    text-decoration: none;
+    box-shadow: var(--shadow-md);
+}
+
+.cta-button:hover {
+    background: var(--primary-dark);
+    box-shadow: var(--shadow-primary);
+    color: var(--white);
+}
+
+.cta-button.disabled {
+    background: var(--gray-light);
+    color: var(--medium-gray);
+    cursor: not-allowed;
+    pointer-events: none;
+    box-shadow: none;
+}
+
+.cta-button.end-cta {
+    font-style: italic;
+    background: var(--light-gray);
+    color: var(--dark-gray);
+}
+
+.calendar-wrap {
+    position: relative;
+}
+
+.calendar-btn-wrap {
+    position: relative;
+}
+
+.calendar-button {
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: 50%;
+    padding: 0.75rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 48px;
+    height: 48px;
+    box-shadow: var(--shadow-md);
+    transition: background 0.3s ease;
+}
+
+.calendar-button:hover {
+    background: var(--primary-dark);
+}
+
+.calendar-dropup {
+    position: absolute;
+    bottom: 120%;
+    right: -4px;
+    background: var(--white);
+    border: 1px solid var(--light-gray);
+    border-radius: var(--radius-sm);
+    padding: 0.5rem;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    display: none;
+    z-index: 15;
+    animation: fadeInUp 0.3s ease forwards;
+}
+
+.calendar-dropup.show {
+    display: block;
+}
+
+.calendar-option {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.4rem 0.6rem;
+    font-size: 0.9rem;
+    color: var(--dark-gray);
+    text-decoration: none;
+    border-radius: var(--radius-sm);
+    transition: all 0.2s ease;
+}
+
+.calendar-option i {
+    font-size: 1.1rem;
+}
+
+.calendar-option:hover {
+    background: var(--primary-extra-light);
+    color: var(--primary);
+}
+
+/* Activities List Styles */
+.activities-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-md);
+    margin-bottom: var(--space-xl);
+}
+
+.search-box {
+    flex: 1;
+    min-width: 250px;
+    position: relative;
+}
+
+.search-box input {
+    width: 100%;
+    padding: var(--space-sm) var(--space-md);
+    padding-right: 40px;
+    border: 1px solid var(--light-gray);
+    border-radius: var(--radius-md);
+    font-size: 0.95rem;
+    transition: all var(--transition-fast);
+}
+
+.search-box input:focus {
+    border-color: var(--primary);
+    box-shadow: var(--shadow-primary);
+    outline: none;
+}
+
+.search-button {
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 100%;
+    width: 40px;
+    background: transparent;
+    border: none;
+    color: var(--medium-gray);
+    cursor: pointer;
+    border-top-right-radius: var(--radius-md);
+    border-bottom-right-radius: var(--radius-md);
+    transition: all var(--transition-fast);
+}
+
+.search-button:hover {
+    color: var(--primary);
+}
+
+.activities-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+    padding: 0 var(--space-md);
+}
+
+.activity-card.list-view {
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    background: var(--white);
+    overflow: hidden;
+    transform: translateY(20px);
+}
+
+.pagination-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-sm);
+    margin-top: 3.2rem;
+    margin-bottom: 3rem;
+    padding: 0 var(--space-md);
+}
+
+.pagination-prev,
+.pagination-next {
+    padding: var(--space-sm) var(--space-md);
+    border-radius: var(--radius-md);
+    width: auto;
+}
+
+.pagination-numbers {
+    display: flex;
+    gap: var(--space-xs);
+}
+
+.pagination-number {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-round);
+    background: transparent;
+    border: 1px solid var(--light-gray);
+    color: var(--dark-gray);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.pagination-number:hover:not(.active) {
+    background: var(--primary-extra-light);
+    color: var(--primary);
+    border-color: var(--primary-light);
+}
+
+.pagination-number.active {
+    background: var(--primary);
+    color: var(--white);
+    border-color: var(--primary);
+}
+
+.pagination-ellipsis {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--medium-gray);
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Styles */
+@media (min-width: 768px) {
+    .activity-card-inner {
+        flex-direction: row;
+    }
+
+    .activity-media {
+        width: 50%;
+        aspect-ratio: unset;
+    }
+
+    .activity-content {
+        width: 50%;
+        padding: var(--space-lg);
+    }
+
+    .activity-title {
+        font-size: var(--h3);
+    }
+
+    .slider-container {
+        padding: 0 var(--space-lg);
+    }
+
+    .activities-list {
+        padding: 0 var(--space-lg);
+    }
+}
+
+@media (min-width: 992px) {
+
+    .slider-container {
+        padding: 0;
+    }
+
+    .activities-list {
+        padding: 0;
+    }
+}
+
+/* Event Header */
+.activity-masterbox-header {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.activity-masterbox-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+.activity-masterbox-title {
+    font-size: 2rem;
+    color: var(--secondary);
+    margin-bottom: 0.5rem;
+}
+
+.activity-masterbox-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.meta-masterbox-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--medium-gray);
+}
+
+.meta-masterbox-item i {
+    color: var(--primary);
+}
+
+.activity-masterbox-description {
+    color: var(--dark-gray);
+    margin-bottom: 1.5rem;
+}
+
+/* Form Section */
+.content-masterbox-section {
+    background-color: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 2rem;
+}
+
+.content-masterbox-section&gt;*:last-child {
+    margin-bottom: 0 !important;
+}
+
+.section-masterbox-title {
+    font-size: 1.5rem;
+    color: var(--secondary);
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--primary-extra-light);
+}
+
+.form-masterbox-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.form-masterbox-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-masterbox-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: var(--secondary);
+}
+
+.form-masterbox-label .required {
+    color: var(--primary);
+    margin-left: 0.25rem;
+}
+
+.form-masterbox-control {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--light-gray);
+    border-radius: var(--radius-md);
+    font-size: 1rem;
+    transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.form-masterbox-control:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px var(--primary-extra-light);
+}
+
+.form-masterbox-control::placeholder {
+    color: var(--medium-gray);
+    opacity: 0.6;
+}
+
+.form-masterbox-group select {
+    width: 100%;
+    background-color: #fff;
+    background-image: url(&quot;data:image/svg+xml,%3Csvg fill='black' height='16' viewBox='0 0 24 24' width='16' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E&quot;);
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 16px 16px;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+.radio-masterbox-group,
+.checkbox-masterbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.radio-masterbox-option,
+.checkbox-masterbox-option {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.radio-masterbox-option input,
+.checkbox-masterbox-option input {
+    width: 1.25rem;
+    height: 1.25rem;
+    accent-color: var(--primary);
+}
+
+.radio-masterbox-option label,
+.checkbox-masterbox-option label {
+    cursor: pointer;
+}
+
+.form-masterbox-link {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+    margin-left: 0.25rem;
+}
+
+.form-masterbox-link:hover {
+    text-decoration: underline;
+}
+
+.conditional-masterbox-field {
+    display: none;
+    margin-top: 1rem;
+    padding-left: 1.75rem;
+    border-left: 2px solid var(--primary-extra-light);
+}
+
+.conditional-masterbox-field.active {
+    display: block;
+}
+
+/* Pricing Section */
+.pricing-masterbox-section {
+    background-color: var(--primary-extra-light);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+.price-masterbox-display {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.price-masterbox-card {
+    flex: 1;
+    min-width: 200px;
+    background-color: var(--white);
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+    border-top: 4px solid var(--primary);
+}
+
+.price-masterbox-type {
+    font-size: 1rem;
+    color: var(--medium-gray);
+    margin-bottom: 0.5rem;
+}
+
+.price-masterbox-amount {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--secondary);
+}
+
+.price-masterbox-note {
+    font-size: 0.875rem;
+    color: var(--medium-gray);
+    margin-top: 0.5rem;
+}
+
+/* Submit Section */
+.submit-masterbox-section {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.submit-masterbox-button {
+    background-color: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: var(--radius-xl);
+    padding: 1rem 2rem;
+    width: 100%;
+    font-size: 1.125rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.submit-masterbox-button:hover {
+    background-color: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-primary);
+}
+
+.submit-masterbox-button:disabled {
+    background-color: var(--medium-gray);
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Success Message */
+.success-masterbox-message {
+    display: none;
+    text-align: center;
+    padding: 2rem;
+    background-color: var(--primary-extra-light);
+    border-radius: var(--radius-lg);
+    margin-bottom: 2rem;
+}
+
+.success-masterbox-message.active {
+    display: block;
+}
+
+.success-masterbox-icon {
+    font-size: 3rem;
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+/* Error Styles */
+.error-masterbox-message {
+    color: var(--primary);
+    font-size: 0.875rem;
+    margin-top: 0.5rem;
+    display: none;
+}
+
+.form-masterbox-group.error .error-masterbox-message {
+    display: block;
+}
+
+.form-masterbox-group.error .form-masterbox-control {
+    border-color: var(--primary);
+}
+
+/* Responsive Styles */
+@media (min-width: 768px) {
+    .activity-masterbox-header {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .activity-masterbox-image {
+        width: 40%;
+        height: auto;
+        max-height: 400px;
+    }
+
+    .activity-masterbox-info {
+        width: 60%;
+        padding-left: 2rem;
+    }
+
+    .masterbox-header {
+        padding: 1rem 2rem;
+    }
+
+    .masterbox-content {
+        padding: 4rem 3rem;
+    }
+}
+&lt;/style&gt;
+
+    &lt;!-- inserts --&gt;
+
+&lt;/body&gt;
+
+&lt;/html&gt;
